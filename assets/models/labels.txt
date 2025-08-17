@@ -1,0 +1,8 @@
+0 cereal
+1 chifle
+2 pan
+3 sal
+4 azucar
+5 tostito
+6 aceite 
+7 barquillo
