@@ -40,29 +40,35 @@ class _ScanScreenState extends State<ScanScreen> {
   }
 
   Future<void> _initializeService() async {
-    // Inicializamos el servicio de clasificación con las etiquetas de productos
+    // Inicializamos el servicio de clasificación
+    // Ahora dejaremos que el servicio cargue las etiquetas desde el archivo labels.txt
     bool modelLoaded = await _classificationService.initialize(
-      customLabels: [
-        'cereal',
-        'chifle',
-        'pan',
-        'sal',
-        'azucar',
-        'tostito',
-        'aceite',
-        'barquillo',
-      ],
+      customLabels:
+          [], // Dejamos vacío para usar las etiquetas del archivo labels.txt
     );
 
     if (!modelLoaded) {
-      print('Error cargando modelo - verificar model.tflite en assets/models/');
+      print(
+        'Error cargando modelo - verificar model_unquant.tflite en assets/models/',
+      );
       // Mostramos un toast informativo
       Fluttertoast.showToast(
-        msg: "Modo de demostración activado - Modelo no disponible",
+        msg:
+            "Modo de demostración activado - Usando simulación de clasificación",
         toastLength: Toast.LENGTH_LONG,
+        backgroundColor: Colors.orange,
+        textColor: Colors.white,
       );
     } else {
-      print('Modelo cargado exitosamente');
+      print(
+        'Modelo cargado exitosamente - Listo para clasificación de productos',
+      );
+      Fluttertoast.showToast(
+        msg: "Modelo de clasificación listo",
+        toastLength: Toast.LENGTH_SHORT,
+        backgroundColor: Colors.green,
+        textColor: Colors.white,
+      );
     }
   }
 
@@ -617,10 +623,13 @@ class _ScanScreenState extends State<ScanScreen> {
                                     nombre.toLowerCase(),
                                   );
 
+                                  // Generar un ID basado en el nombre del producto para identificarlo únicamente
+                                  String productId =
+                                      'producto_${nombre.toLowerCase().replaceAll(' ', '_')}';
+
                                   // Crear el producto con el constructor estándar
                                   final producto = Producto(
-                                    id: DateTime.now()
-                                        .toString(), // Generar un ID único
+                                    id: productId, // ID basado en el nombre para que sea consistente
                                     nombre: nombre,
                                     precio: precio,
                                     imagen: _obtenerRutaImagenSegura(

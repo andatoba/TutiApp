@@ -41,6 +41,7 @@ dependencies:
   permission_handler: ^12.0.1
   flutter_tts: ^4.2.3
   tflite_flutter: ^0.11.0
+  image: ^4.1.7
 
 dev_dependencies:
   flutter_test:
@@ -80,7 +81,6 @@ flutter:
     - assets/productos/vino.jpeg
     - assets/models/labels.txt
     - assets/models/model_unquant.tflite
-    - assets/models/model.tflite
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

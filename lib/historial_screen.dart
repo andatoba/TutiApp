@@ -18,8 +18,30 @@ class _HistorialScreenState extends State<HistorialScreen> {
   void initState() {
     super.initState();
     // Cargar el historial al iniciar la pantalla
-    Future.microtask(() {
-      Provider.of<CarritoService>(context, listen: false).cargarHistorial();
+    Future.microtask(() async {
+      print('Pantalla de historial: Cargando historial de compras...');
+      await Provider.of<CarritoService>(
+        context,
+        listen: false,
+      ).cargarHistorial();
+
+      // Verificar que se haya cargado correctamente
+      final historial = Provider.of<CarritoService>(
+        context,
+        listen: false,
+      ).historialCompras;
+      if (historial.isNotEmpty) {
+        print('Historial cargado con éxito: ${historial.length} compras');
+        if (historial.first.productos.isNotEmpty) {
+          print('Última compra: ${historial.first.fecha.toString()}');
+          print('Productos en la última compra:');
+          for (var p in historial.first.productos) {
+            print('  - ${p.nombre} (${p.cantidad}x): \$${p.precio}');
+          }
+        }
+      } else {
+        print('No hay compras en el historial');
+      }
     });
   }
 
@@ -261,6 +283,14 @@ class _HistorialScreenState extends State<HistorialScreen> {
 
   // Método para obtener la ruta de la imagen de forma segura
   String _obtenerRutaImagenSegura(String nombre) {
+    print('Buscando imagen para producto: "$nombre"');
+
+    // Si el nombre viene vacío o es nulo
+    if (nombre.isEmpty) {
+      print('Nombre de producto vacío, usando imagen genérica');
+      return 'assets/productos/cereal.jpeg';
+    }
+
     // Mapeo de nombres de productos a nombres de archivos
     final Map<String, String> nombresArchivos = {
       'aceite': 'aceite',
@@ -272,17 +302,38 @@ class _HistorialScreenState extends State<HistorialScreen> {
       'azúcar': 'azucar',
       'tostito': 'tostito',
       'barquillo': 'barquillo',
+      'leche': 'leche',
+      'vino': 'vino',
     };
 
     // Normalizamos el nombre del producto
     final nombreNormalizado = nombre.toLowerCase().trim();
+    print('Nombre normalizado: "$nombreNormalizado"');
+
+    // Intentamos encontrar coincidencia parcial si no hay exacta
+    String? coincidencia;
 
     // Usamos el mapeo para obtener el nombre del archivo correcto
     if (nombresArchivos.containsKey(nombreNormalizado)) {
-      return 'assets/productos/${nombresArchivos[nombreNormalizado]}.jpeg';
+      coincidencia = nombresArchivos[nombreNormalizado];
+    } else {
+      // Buscar coincidencia parcial
+      for (var key in nombresArchivos.keys) {
+        if (nombreNormalizado.contains(key)) {
+          coincidencia = nombresArchivos[key];
+          print('Encontrada coincidencia parcial: $key');
+          break;
+        }
+      }
+    }
+
+    if (coincidencia != null) {
+      print('Usando imagen: assets/productos/$coincidencia.jpeg');
+      return 'assets/productos/$coincidencia.jpeg';
     }
 
     // Si no hay coincidencia, usamos una imagen genérica
-    return 'assets/productos/aceite.jpeg';
+    print('No se encontró imagen, usando genérica');
+    return 'assets/productos/cereal.jpeg';
   }
 }

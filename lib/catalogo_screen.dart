@@ -271,9 +271,14 @@ class _CatalogoScreenState extends State<CatalogoScreen> {
                                     context,
                                     listen: false,
                                   );
+
+                              // Generar un ID basado en el nombre del producto para identificarlo únicamente
+                              String productId =
+                                  'producto_${producto['nombre'].toString().toLowerCase().replaceAll(' ', '_')}';
+
                               carritoService.agregarProducto(
                                 Producto(
-                                  id: 'algún_id',
+                                  id: productId,
                                   nombre: producto['nombre'],
                                   precio: producto['precio'],
                                   imagen: producto['imagen'],
