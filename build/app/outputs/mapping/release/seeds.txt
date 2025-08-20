@@ -1,0 +1,1989 @@
+org.tensorflow.lite.TensorImpl
+androidx.lifecycle.ReportFragment
+kotlinx.coroutines.android.AndroidDispatcherFactory
+androidx.profileinstaller.ProfileInstallerInitializer
+androidx.appcompat.widget.AlertDialogLayout
+androidx.appcompat.widget.ActionBarOverlayLayout
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback
+androidx.lifecycle.ReportFragment$LifecycleCallbacks
+org.tensorflow.lite.DataTypeUtils
+androidx.appcompat.widget.Toolbar
+org.tensorflow.lite.InterpreterApi$Options
+androidx.lifecycle.ProcessLifecycleInitializer
+org.tensorflow.lite.TensorFlowLite
+androidx.window.extensions.core.util.function.Function
+androidx.preference.TwoStatePreference
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements
+org.tensorflow.lite.Tensor
+org.tensorflow.lite.nnapi.NnApiDelegate$Options
+org.tensorflow.lite.nnapi.NnApiDelegate
+org.tensorflow.lite.RuntimeFlavor
+androidx.preference.Preference
+io.flutter.view.TextureRegistry$ImageConsumer
+androidx.appcompat.view.menu.ExpandedMenuView
+org.tensorflow.lite.TensorFlowLite$1
+org.tensorflow.lite.NativeInterpreterWrapper
+androidx.recyclerview.widget.StaggeredGridLayoutManager
+org.tensorflow.lite.Delegate
+kotlin.coroutines.jvm.internal.BaseContinuationImpl
+org.tensorflow.lite.InterpreterFactoryImpl
+androidx.preference.UnPressableLinearLayout
+androidx.preference.DropDownPreference
+androidx.appcompat.app.AlertController$RecycleListView
+androidx.preference.CheckBoxPreference
+androidx.core.graphics.drawable.IconCompat
+androidx.preference.EditTextPreference
+org.tensorflow.lite.DataType
+org.tensorflow.lite.TensorFlowLite$RuntimeFromSystem
+io.flutter.plugins.GeneratedPluginRegistrant
+androidx.preference.SwitchPreferenceCompat
+androidx.recyclerview.widget.LinearLayoutManager
+io.flutter.plugin.platform.SingleViewPresentation
+io.flutter.embedding.engine.plugins.lifecycle.HiddenLifecycleReference
+io.flutter.view.FlutterCallbackInformation
+org.tensorflow.lite.DataType$1
+io.github.ponnamkarthik.toast.fluttertoast.FlutterToastPlugin
+org.tensorflow.lite.annotations.UsedByReflection
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer
+org.tensorflow.lite.DelegateFactory
+androidx.appcompat.widget.SearchView$SearchAutoComplete
+androidx.lifecycle.ProcessLifecycleOwner$attach$1
+androidx.profileinstaller.ProfileInstallReceiver
+androidx.core.app.RemoteActionCompat
+io.flutter.view.AccessibilityViewEmbedder
+androidx.appcompat.widget.SwitchCompat
+androidx.window.extensions.core.util.function.Consumer
+androidx.versionedparcelable.ParcelImpl
+androidx.recyclerview.widget.GridLayoutManager
+androidx.appcompat.widget.ActivityChooserView$InnerLayout
+androidx.preference.PreferenceCategory
+androidx.appcompat.widget.ActionBarContainer
+androidx.window.area.reflectionguard.WindowAreaComponentApi2Requirements
+androidx.appcompat.widget.DialogTitle
+org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface
+org.tensorflow.lite.TensorFlowLite$RuntimeFromApplication
+io.flutter.plugins.imagepicker.ImagePickerFileProvider
+org.tensorflow.lite.R
+org.tensorflow.lite.InterpreterApi
+androidx.appcompat.widget.ViewStubCompat
+androidx.lifecycle.DefaultLifecycleObserver
+androidx.startup.InitializationProvider
+org.tensorflow.lite.InterpreterImpl$Options
+com.example.proyecto.MainActivity
+com.tundralabs.fluttertts.FlutterTtsPlugin
+androidx.preference.SeekBarPreference
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback
+androidx.versionedparcelable.CustomVersionedParcelable
+androidx.appcompat.widget.FitWindowsFrameLayout
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack
+androidx.core.app.RemoteActionCompatParcelizer
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime
+androidx.core.app.CoreComponentFactory
+io.flutter.view.TextureRegistry$SurfaceProducer
+androidx.appcompat.view.menu.ActionMenuItemView
+androidx.appcompat.widget.ContentFrameLayout
+androidx.window.layout.adapter.sidecar.SidecarCompat
+org.tensorflow.lite.nnapi.NnApiDelegateImpl
+org.tensorflow.lite.NativeSignatureRunnerWrapper
+io.flutter.plugins.imagepicker.ImagePickerPlugin
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback
+androidx.preference.PreferenceGroup
+org.tensorflow.lite.Tensor$QuantizationParams
+androidx.window.extensions.core.util.function.Predicate
+androidx.appcompat.widget.FitWindowsLinearLayout
+androidx.preference.ListPreference
+android.support.v4.app.RemoteActionCompatParcelizer
+org.tensorflow.lite.gpu.GpuDelegate$Options
+org.tensorflow.lite.gpu.GpuDelegate
+androidx.preference.MultiSelectListPreference
+android.support.v4.graphics.drawable.IconCompatParcelizer
+androidx.appcompat.widget.ButtonBarLayout
+org.tensorflow.lite.gpu.CompatibilityList
+androidx.appcompat.widget.SearchView
+org.tensorflow.lite.InterpreterFactoryApi
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper
+androidx.core.graphics.drawable.IconCompatParcelizer
+androidx.appcompat.widget.ActionMenuView
+org.tensorflow.lite.Interpreter$Options
+androidx.recyclerview.widget.RecyclerView
+io.flutter.view.TextureRegistry$GLTextureConsumer
+androidx.preference.internal.PreferenceImageView
+androidx.preference.PreferenceScreen
+kotlinx.coroutines.internal.StackTraceRecoveryKt
+org.tensorflow.lite.InterpreterFactory
+io.flutter.view.TextureRegistry$ImageTextureEntry
+io.flutter.embedding.engine.FlutterOverlaySurface
+androidx.preference.DialogPreference
+androidx.core.widget.NestedScrollView
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback
+io.flutter.view.TextureRegistry$SurfaceTextureEntry
+org.tensorflow.lite.Interpreter
+io.flutter.plugins.flutter_plugin_android_lifecycle.FlutterAndroidLifecyclePlugin
+io.flutter.plugins.sharedpreferences.SharedPreferencesPlugin
+org.tensorflow.lite.DataTypeUtils$1
+io.flutter.embedding.engine.FlutterJNI
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback
+androidx.appcompat.widget.ActionBarContextView
+io.flutter.plugins.sharedpreferences.LegacySharedPreferencesPlugin
+io.flutter.plugin.text.ProcessTextPlugin
+com.baseflow.permissionhandler.PermissionHandlerPlugin
+org.tensorflow.lite.gpu.GpuDelegateNative
+androidx.preference.SwitchPreference
+androidx.appcompat.view.menu.ListMenuItemView
+org.tensorflow.lite.NativeInterpreterWrapperExperimental
+androidx.annotation.Keep
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime
+org.tensorflow.lite.InterpreterImpl
+androidx.appcompat.widget.SearchView$SavedState: android.os.Parcelable$Creator CREATOR
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType[] $VALUES
+androidx.datastore.preferences.PreferencesProto$Value: int FLOAT_FIELD_NUMBER
+org.tensorflow.lite.Interpreter: java.lang.String[] signatureKeyList
+kotlinx.coroutines.EventLoopImplBase: int _isCompleted
+io.flutter.plugin.platform.SingleViewPresentation: io.flutter.plugin.platform.SingleViewPresentation$AccessibilityDelegatingFrameLayout rootView
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: androidx.lifecycle.ReportFragment$LifecycleCallbacks$Companion Companion
+io.flutter.plugin.platform.SingleViewPresentation: io.flutter.plugin.platform.SingleViewPresentation$PresentationState state
+io.flutter.plugin.platform.SingleViewPresentation: android.view.View$OnFocusChangeListener focusChangeListener
+kotlinx.coroutines.channels.BufferedChannel: long completedExpandBuffersAndPauseFlag
+org.tensorflow.lite.NativeInterpreterWrapper: long modelHandle
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer this$0
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: long lastQueueTime
+io.flutter.embedding.engine.FlutterJNI: io.flutter.plugin.localization.LocalizationPlugin localizationPlugin
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+io.flutter.view.FlutterCallbackInformation: java.lang.String callbackClassName
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType INT16
+kotlinx.coroutines.scheduling.CoroutineScheduler: long controlState
+io.flutter.plugins.GeneratedPluginRegistrant: java.lang.String TAG
+org.tensorflow.lite.NativeInterpreterWrapper: java.util.Map outputsIndexes
+io.flutter.embedding.engine.FlutterJNI: float refreshRateFPS
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.Boolean allowFp16
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime FROM_SYSTEM_ONLY
+kotlinx.coroutines.CancelledContinuation: int _resumed
+io.flutter.embedding.engine.FlutterJNI: boolean loadLibraryCalled
+io.flutter.embedding.engine.FlutterJNI: java.lang.String TAG
+org.tensorflow.lite.NativeInterpreterWrapper: long errorHandle
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime FROM_APPLICATION_ONLY
+org.tensorflow.lite.Interpreter: org.tensorflow.lite.NativeInterpreterWrapperExperimental wrapperExperimental
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _exceptionsHolder
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event$Companion Companion
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int MEMOIZED_SERIALIZED_SIZE_MASK
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: int PREFERENCES_FIELD_NUMBER
+androidx.datastore.preferences.PreferencesProto$Value: androidx.datastore.preferences.protobuf.Parser PARSER
+androidx.datastore.preferences.PreferencesProto$Value: int valueCase_
+org.tensorflow.lite.DataType: int value
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object _closeCause
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] $VALUES
+io.flutter.embedding.engine.FlutterJNI: float displayHeight
+kotlinx.coroutines.JobSupport: java.lang.Object _parentHandle
+io.flutter.plugin.platform.SingleViewPresentation: io.flutter.plugin.platform.AccessibilityEventsDelegate accessibilityEventsDelegate
+kotlinx.coroutines.channels.BufferedChannel: long receivers
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int executionPreference
+org.tensorflow.lite.NativeInterpreterWrapper: int ERROR_BUFFER_SIZE
+org.tensorflow.lite.InterpreterImpl$Options: java.lang.Boolean useXNNPACK
+io.flutter.embedding.engine.FlutterJNI: boolean prefetchDefaultFontManagerCalled
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_RESUME
+io.flutter.plugin.platform.SingleViewPresentation: boolean startFocused
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType INT32
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.dart.PlatformMessageHandler platformMessageHandler
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: java.util.List mutators
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: java.util.List finalClippingPaths
+androidx.datastore.preferences.protobuf.AbstractMessageLite: int memoizedHashCode
+kotlinx.coroutines.flow.StateFlowImpl: java.lang.Object _state
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: long delegateHandle
+io.flutter.embedding.engine.FlutterJNI: java.util.Set engineLifecycleListeners
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: boolean attached
+io.flutter.embedding.engine.FlutterJNI: java.lang.Long nativeShellHolderId
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _next
+io.flutter.embedding.engine.FlutterJNI: java.util.concurrent.locks.ReentrantReadWriteLock shellHolderLock
+kotlinx.coroutines.scheduling.WorkQueue: int blockingTasksInBuffer
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType FLOAT32
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_PAUSE
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.deferredcomponents.DeferredComponentManager deferredComponentManager
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: io.flutter.embedding.engine.renderer.FlutterRenderer this$0
+kotlinx.coroutines.internal.LockFreeTaskQueue: java.lang.Object _cur
+kotlinx.coroutines.internal.LimitedDispatcher: int runningWorkers
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_START
+kotlinx.coroutines.scheduling.WorkQueue: int consumerIndex
+org.tensorflow.lite.gpu.GpuDelegate: long delegateHandle
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime[] $VALUES
+org.tensorflow.lite.InterpreterApi$Options: int numThreads
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _parentHandle
+io.flutter.embedding.engine.FlutterOverlaySurface: int id
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType[] values
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: androidx.datastore.preferences.protobuf.UnknownFieldSetLite unknownFields
+org.tensorflow.lite.TensorFlowLite: java.lang.Throwable LOAD_LIBRARY_EXCEPTION
+org.tensorflow.lite.gpu.CompatibilityList: long compatibilityListHandle
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int requestedWidth
+org.tensorflow.lite.InterpreterApi$Options: java.lang.Boolean allowCancellation
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int memoizedSerializedSize
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _queue
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean needsSave
+kotlinx.coroutines.CancellableContinuationImpl: int _decisionAndIndex
+kotlinx.coroutines.scheduling.CoroutineScheduler: long parkedWorkersStack
+io.flutter.plugin.platform.SingleViewPresentation: android.content.Context outerContext
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _removedRef
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String modelToken
+org.tensorflow.lite.TensorImpl: int[] shapeSignatureCopy
+kotlinx.coroutines.JobSupport$Finishing: java.lang.Object _rootCause
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.WindowInsets lastWindowInsets
+org.tensorflow.lite.NativeInterpreterWrapper: long inferenceDurationNanoseconds
+io.flutter.view.AccessibilityViewEmbedder: int nextFlutterId
+org.tensorflow.lite.TensorFlowLite: java.lang.String[][] TFLITE_RUNTIME_LIBNAMES
+kotlinx.coroutines.sync.MutexImpl: java.lang.Object owner
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.Boolean useNnapiCpu
+io.flutter.embedding.engine.FlutterJNI: float displayWidth
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.DataType dtype
+kotlinx.coroutines.internal.DispatchedContinuation: java.lang.Object _reusableCancellableContinuation
+io.flutter.view.AccessibilityViewEmbedder: android.view.View rootAccessibilityView
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: boolean released
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int UNINITIALIZED_SERIALIZED_SIZE
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int EXECUTION_PREFERENCE_FAST_SINGLE_ANSWER
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String acceleratorName
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int UNINITIALIZED_HASH_CODE
+androidx.appcompat.widget.Toolbar$SavedState: android.os.Parcelable$Creator CREATOR
+io.flutter.view.AccessibilityViewEmbedder: java.util.Map embeddedViewToDisplayBounds
+androidx.datastore.preferences.PreferencesProto$Value: int DOUBLE_FIELD_NUMBER
+org.tensorflow.lite.TensorFlowLite$RuntimeFromApplication: org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime TFLITE
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.View view
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object sendSegment
+kotlinx.coroutines.InvokeOnCancelling: int _invoked
+org.tensorflow.lite.InterpreterImpl$Options: java.lang.Boolean allowFp16PrecisionForFp32
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_ANY
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: boolean released
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType STRING
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_STOP
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int indexInArray
+kotlinx.coroutines.internal.ResizableAtomicArray: java.util.concurrent.atomic.AtomicReferenceArray array
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: long id
+kotlinx.coroutines.android.HandlerDispatcherKt: android.view.Choreographer choreographer
+org.tensorflow.lite.NativeSignatureRunnerWrapper: long errorHandle
+io.flutter.view.AccessibilityViewEmbedder: java.util.Map originToFlutterId
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object receiveSegment
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime PREFER_SYSTEM_OVER_APPLICATION
+kotlinx.coroutines.DefaultExecutor: int debugStatus
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Waiter waiters
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: long _state
+org.tensorflow.lite.nnapi.NnApiDelegate: org.tensorflow.lite.nnapi.NnApiDelegate$Options options
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: long nnApiSupportLibraryHandle
+androidx.datastore.preferences.PreferencesProto$Value: int LONG_FIELD_NUMBER
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: java.util.ArrayDeque imageReaderQueue
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_DESTROY
+io.flutter.view.FlutterCallbackInformation: java.lang.String callbackLibraryPath
+androidx.concurrent.futures.AbstractResolvableFuture: java.lang.Object value
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int EXECUTION_PREFERENCE_UNDEFINED
+org.tensorflow.lite.TensorFlowLite: java.util.logging.Logger logger
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean createNewReader
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _next
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: android.graphics.SurfaceTexture surfaceTexture
+kotlinx.coroutines.internal.LockFreeTaskQueueCore: java.lang.Object _next
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: android.media.Image image
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int EXECUTION_PREFERENCE_SUSTAINED_SPEED
+androidx.versionedparcelable.ParcelImpl: android.os.Parcelable$Creator CREATOR
+org.tensorflow.lite.NativeInterpreterWrapper: long cancellationFlagHandle
+org.tensorflow.lite.InterpreterApi$Options: java.util.List delegates
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.RuntimeFlavor RUNTIME_FLAVOR
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.protobuf.Parser PARSER
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer$PerImageReader lastReaderDequeuedFrom
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: long INVALID_DELEGATE_HANDLE
+kotlinx.coroutines.CancellableContinuationImpl: java.lang.Object _state
+kotlinx.coroutines.internal.AtomicOp: java.lang.Object _consensus
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.PreferencesProto$PreferenceMap DEFAULT_INSTANCE
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.Tensor$QuantizationParams quantizationParamsCopy
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType UINT8
+io.flutter.view.AccessibilityViewEmbedder: android.util.SparseArray flutterIdToOrigin
+org.tensorflow.lite.TensorImpl: int[] shapeCopy
+kotlinx.coroutines.scheduling.WorkQueue: int producerIndex
+kotlinx.coroutines.android.AndroidExceptionPreHandler: java.lang.Object _preHandler
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.protobuf.Parser PARSER
+io.flutter.view.FlutterCallbackInformation: java.lang.String callbackName
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: int workerCtl
+org.tensorflow.lite.gpu.GpuDelegate: long INVALID_DELEGATE_HANDLE
+org.tensorflow.lite.gpu.GpuDelegateNative: java.lang.String TFLITE_GPU_LIB
+org.tensorflow.lite.NativeSignatureRunnerWrapper: boolean isMemoryAllocated
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String cacheDir
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: boolean newFrameAvailable
+org.tensorflow.lite.InterpreterImpl$Options: java.lang.Boolean allowBufferHandleOutput
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: java.lang.String TAG
+kotlinx.coroutines.JobSupport$Finishing: int _isCompleting
+androidx.core.widget.NestedScrollView$SavedState: android.os.Parcelable$Creator CREATOR
+io.flutter.embedding.engine.plugins.lifecycle.HiddenLifecycleReference: androidx.lifecycle.Lifecycle lifecycle
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: java.lang.String TAG
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime: java.lang.Exception exception
+org.tensorflow.lite.TensorFlowLite$1: int[] $SwitchMap$org$tensorflow$lite$InterpreterApi$Options$TfLiteRuntime
+org.tensorflow.lite.NativeInterpreterWrapper: boolean isMemoryAllocated
+kotlinx.coroutines.internal.LockFreeLinkedListNode: java.lang.Object _prev
+kotlinx.coroutines.sync.SemaphoreImpl: java.lang.Object tail
+org.tensorflow.lite.Tensor$QuantizationParams: int zeroPoint
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean released
+org.tensorflow.lite.gpu.CompatibilityList: long INVALID_COMPATIBILITY_LIST_HANDLE
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterJNI$AccessibilityDelegate accessibilityDelegate
+io.flutter.embedding.engine.FlutterJNI: float displayDensity
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl[] outputTensors
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback: io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback this$0
+org.tensorflow.lite.RuntimeFlavor: org.tensorflow.lite.RuntimeFlavor[] $VALUES
+kotlinx.coroutines.scheduling.CoroutineScheduler: int _isTerminated
+androidx.datastore.preferences.PreferencesProto$Value: int BOOLEAN_FIELD_NUMBER
+kotlinx.coroutines.internal.ThreadSafeHeap: int _size
+kotlinx.coroutines.scheduling.WorkQueue: java.lang.Object lastScheduledTask
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterJNI$AsyncWaitForVsyncDelegate asyncWaitForVsyncDelegate
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$InsetsListener insetsListener
+org.tensorflow.lite.NativeInterpreterWrapper: boolean originalGraphHasUnresolvedFlexOp
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.Integer maxDelegatedPartitions
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Listener listeners
+org.tensorflow.lite.TensorFlowLite: boolean isInit
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+kotlinx.coroutines.sync.SemaphoreImpl: long deqIdx
+androidx.datastore.preferences.PreferencesProto$Value: int BYTES_FIELD_NUMBER
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object closeHandler
+org.tensorflow.lite.nnapi.NnApiDelegate: boolean initialized
+org.tensorflow.lite.NativeInterpreterWrapper: java.nio.ByteBuffer modelByteBuffer
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.protobuf.Internal$ProtobufList strings_
+kotlinx.coroutines.DispatchedCoroutine: int _decision
+androidx.datastore.preferences.PreferencesProto$StringSet: androidx.datastore.preferences.PreferencesProto$StringSet DEFAULT_INSTANCE
+kotlinx.coroutines.UndispatchedCoroutine: boolean threadLocalIsSet
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_CREATE
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int MAX_DEQUEUED_IMAGES
+org.tensorflow.lite.NativeInterpreterWrapper: java.util.Map inputsIndexes
+kotlinx.coroutines.scheduling.CoroutineScheduler$Worker: java.lang.Object nextParkedWorker
+io.flutter.embedding.engine.FlutterJNI: java.util.Set flutterUiDisplayListeners
+kotlinx.coroutines.JobSupport: java.lang.Object _state
+kotlinx.coroutines.channels.BufferedChannel: long bufferEnd
+androidx.datastore.preferences.PreferencesProto$Value: int STRING_FIELD_NUMBER
+androidx.customview.view.AbsSavedState: android.os.Parcelable$Creator CREATOR
+org.tensorflow.lite.NativeInterpreterWrapper: java.util.Map signatureRunnerMap
+kotlinx.coroutines.channels.BufferedChannel: java.lang.Object bufferEndSegment
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: java.lang.Thread thread
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType BOOL
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean VERBOSE_LOGS
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int requestedHeight
+androidx.recyclerview.widget.LinearLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean notifiedDestroy
+androidx.recyclerview.widget.StaggeredGridLayoutManager$LazySpanLookup$FullSpanItem: android.os.Parcelable$Creator CREATOR
+org.tensorflow.lite.gpu.GpuDelegateNative: boolean isInit
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: java.util.ArrayList lastDequeuedImage
+io.flutter.plugin.platform.SingleViewPresentation: int viewId
+io.flutter.embedding.engine.FlutterJNI: boolean initCalled
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback animationCallback
+kotlinx.coroutines.flow.StateFlowSlot: java.lang.Object _state
+androidx.datastore.preferences.PreferencesProto$Value: int INTEGER_FIELD_NUMBER
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime runtime
+io.flutter.view.AccessibilityViewEmbedder: java.lang.String TAG
+io.flutter.embedding.engine.FlutterJNI: java.lang.String vmServiceUri
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: long id
+org.tensorflow.lite.nnapi.NnApiDelegate: org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface impl
+org.tensorflow.lite.NativeInterpreterWrapper: long interpreterHandle
+org.tensorflow.lite.InterpreterImpl: org.tensorflow.lite.NativeInterpreterWrapper wrapper
+org.tensorflow.lite.NativeInterpreterWrapper: java.util.List delegates
+kotlinx.coroutines.CompletedExceptionally: int _handled
+kotlinx.coroutines.EventLoopImplBase: java.lang.Object _delayed
+androidx.datastore.preferences.PreferencesProto$PreferenceMap: androidx.datastore.preferences.protobuf.MapFieldLite preferences_
+io.flutter.plugin.platform.SingleViewPresentation: android.widget.FrameLayout container
+io.flutter.view.AccessibilityViewEmbedder: io.flutter.view.AccessibilityViewEmbedder$ReflectionAccessors reflectionAccessors
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: boolean ignoringFence
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.view.TextureRegistry$SurfaceProducer$Callback callback
+androidx.datastore.preferences.PreferencesProto$Value: java.lang.Object value_
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean ignoringFence
+org.tensorflow.lite.InterpreterApi$Options: java.util.List delegateFactories
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int numTrims
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: java.util.HashMap perImageReaders
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: java.lang.Object lock
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: androidx.concurrent.futures.AbstractResolvableFuture$Waiter next
+org.tensorflow.lite.DataType$1: int[] $SwitchMap$org$tensorflow$lite$DataType
+io.flutter.embedding.engine.FlutterJNI: io.flutter.plugin.platform.PlatformViewsController platformViewsController
+io.flutter.embedding.engine.FlutterJNI: android.os.Looper mainLooper
+kotlinx.coroutines.sync.SemaphoreImpl: java.lang.Object head
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: int MUTABLE_FLAG_MASK
+androidx.datastore.preferences.PreferencesProto$StringSet: int STRINGS_FIELD_NUMBER
+androidx.recyclerview.widget.RecyclerView$SavedState: android.os.Parcelable$Creator CREATOR
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean trimOnMemoryPressure
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: android.graphics.Matrix finalMatrix
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: float finalOpacity
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: int deferredInsetTypes
+androidx.datastore.preferences.PreferencesProto$Value: int STRING_SET_FIELD_NUMBER
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int MAX_IMAGES
+org.tensorflow.lite.RuntimeFlavor: org.tensorflow.lite.RuntimeFlavor APPLICATION
+org.tensorflow.lite.TensorFlowLite$RuntimeFromSystem: org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime TFLITE
+kotlinx.coroutines.DefaultExecutor: java.lang.Thread _thread
+org.tensorflow.lite.Tensor$QuantizationParams: float scale
+io.flutter.embedding.engine.FlutterJNI: io.flutter.plugin.platform.PlatformViewsController2 platformViewsController2
+org.tensorflow.lite.TensorImpl: long nativeHandle
+kotlinx.coroutines.internal.Segment: int cleanedAndPointers
+kotlinx.coroutines.android.HandlerContext: kotlinx.coroutines.android.HandlerContext _immediate
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean animating
+kotlinx.coroutines.sync.SemaphoreImpl: long enqIdx
+org.tensorflow.lite.NativeInterpreterWrapper: java.util.List ownedDelegates
+androidx.datastore.preferences.protobuf.GeneratedMessageLite: java.util.Map defaultInstanceMap
+org.tensorflow.lite.InterpreterApi$Options: java.lang.Boolean useNNAPI
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: long lastScheduleTime
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl[] inputTensors
+io.flutter.embedding.engine.FlutterOverlaySurface: android.view.Surface surface
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime: org.tensorflow.lite.InterpreterFactoryApi factory
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int EXECUTION_PREFERENCE_LOW_POWER
+org.tensorflow.lite.gpu.GpuDelegateNative: java.lang.Throwable LOAD_LIBRARY_EXCEPTION
+androidx.datastore.preferences.PreferencesProto$Value: androidx.datastore.preferences.PreferencesProto$Value DEFAULT_INSTANCE
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: long lastDequeueTime
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType INT8
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: java.lang.Runnable onFrameConsumed
+kotlinx.coroutines.channels.BufferedChannel: long sendersAndCloseStatus
+org.tensorflow.lite.DataTypeUtils$1: int[] $SwitchMap$org$tensorflow$lite$DataType
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean CLEANUP_ON_MEMORY_PRESSURE
+kotlinx.coroutines.internal.ConcurrentLinkedListNode: java.lang.Object _prev
+org.tensorflow.lite.RuntimeFlavor: org.tensorflow.lite.RuntimeFlavor SYSTEM
+org.tensorflow.lite.NativeSignatureRunnerWrapper: long signatureRunnerHandle
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType INT64
+androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+org.tensorflow.lite.TensorFlowLite: java.util.concurrent.atomic.AtomicBoolean[] haveLogged
+kotlinx.coroutines.sync.SemaphoreImpl: int _availablePermits
+io.flutter.plugin.platform.SingleViewPresentation: java.lang.String TAG
+androidx.core.widget.ImageViewCompat$Api21Impl: void setImageTintList(android.widget.ImageView,android.content.res.ColorStateList)
+androidx.appcompat.widget.LinearLayoutCompat: int getBaselineAlignedChildIndex()
+androidx.core.view.ViewCompat$Api21Impl: float getTranslationZ(android.view.View)
+org.tensorflow.lite.Tensor: org.tensorflow.lite.Tensor$QuantizationParams quantizationParams()
+io.flutter.embedding.engine.FlutterJNI: void nativeUpdateRefreshRate(float)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void endRearDisplayPresentationSession()
+androidx.core.view.ViewCompat$Api23Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.lifecycle.ProcessLifecycleInitializer: ProcessLifecycleInitializer()
+androidx.core.view.ViewCompat$Api30Impl: void setImportantForContentCapture(android.view.View,int)
+org.tensorflow.lite.InterpreterApi$-CC: org.tensorflow.lite.InterpreterApi create(java.io.File,org.tensorflow.lite.InterpreterApi$Options)
+org.tensorflow.lite.TensorImpl: boolean isBuffer(java.lang.Object)
+androidx.core.app.ActivityCompat$Api31Impl: boolean isLaunchedFromBubble(android.app.Activity)
+org.tensorflow.lite.nnapi.NnApiDelegate: void close()
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl21)
+org.tensorflow.lite.TensorImpl: void fillShape(java.lang.Object,int,int[])
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterOverlaySurface createOverlaySurface2()
+androidx.core.app.ActivityCompat$Api23Impl: boolean shouldShowRequestPermissionRationale(android.app.Activity,java.lang.String)
+androidx.datastore.preferences.PreferencesProto$Value$ValueCase: androidx.datastore.preferences.PreferencesProto$Value$ValueCase valueOf(java.lang.String)
+io.flutter.view.TextureRegistry$SurfaceProducer: void setCallback(io.flutter.view.TextureRegistry$SurfaceProducer$Callback)
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl getInputTensor(java.lang.String,java.lang.String)
+org.tensorflow.lite.InterpreterApi: int getOutputIndex(java.lang.String)
+androidx.appcompat.widget.Toolbar: void setSubtitleTextColor(android.content.res.ColorStateList)
+androidx.datastore.preferences.protobuf.FieldType: androidx.datastore.preferences.protobuf.FieldType valueOf(java.lang.String)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setRuntime(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.accessibility.AccessibilityNodeInfo)
+androidx.datastore.preferences.PreferencesProto$Value$ValueCase: androidx.datastore.preferences.PreferencesProto$Value$ValueCase[] values()
+org.tensorflow.lite.InterpreterImpl: int getOutputIndex(java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: void initDelegatesWithInterpreterFactory()
+io.flutter.embedding.engine.FlutterJNI: void onDisplayPlatformView2(int,int,int,int,int,int,int,io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean access$100(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+org.tensorflow.lite.InterpreterImpl: void close()
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State valueOf(java.lang.String)
+androidx.appcompat.view.menu.ListMenuItemView: void setTitle(java.lang.CharSequence)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean access$300(io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer)
+io.flutter.embedding.engine.FlutterJNI: void nativeSetAccessibilityFeatures(long,int)
+androidx.core.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.ContentFrameLayout: ContentFrameLayout(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setCancellable(boolean)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.WindowInsets access$500(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+io.flutter.plugins.imagepicker.Messages$SourceCamera: io.flutter.plugins.imagepicker.Messages$SourceCamera[] values()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetBottom(android.view.DisplayCutout)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons[] values()
+androidx.core.view.ViewCompat$Api26Impl: boolean isFocusedByDefault(android.view.View)
+androidx.core.view.ViewCompat$Api30Impl: int getImportantForContentCapture(android.view.View)
+org.tensorflow.lite.InterpreterFactoryImpl: org.tensorflow.lite.InterpreterApi create(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterApi$Options)
+androidx.core.view.MenuItemCompat$Api26Impl: java.lang.CharSequence getTooltipText(android.view.MenuItem)
+org.tensorflow.lite.Delegate: long getNativeHandle()
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.Delegate maybeCreateFlexDelegate(java.util.List)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetRight()
+io.flutter.embedding.engine.systemchannels.TextInputChannel$TextCapitalization: io.flutter.embedding.engine.systemchannels.TextInputChannel$TextCapitalization valueOf(java.lang.String)
+io.flutter.view.AccessibilityBridge$TextDirection: io.flutter.view.AccessibilityBridge$TextDirection valueOf(java.lang.String)
+androidx.appcompat.widget.SwitchCompat: java.lang.CharSequence getTextOff()
+org.tensorflow.lite.InterpreterFactory: InterpreterFactory()
+androidx.window.layout.util.ContextCompatHelperApi30: androidx.core.view.WindowInsetsCompat currentWindowInsets(android.content.Context)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setTooltipText(android.view.MenuItem,java.lang.CharSequence)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setScaleX(float)
+androidx.core.view.ViewCompat$Api26Impl: android.view.View keyboardNavigationClusterSearch(android.view.View,android.view.View,int)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int numImages()
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getCollapseContentDescription()
+androidx.appcompat.widget.SwitchCompat: java.lang.CharSequence getTextOn()
+androidx.appcompat.widget.Toolbar: void setNavigationContentDescription(int)
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.Tensor$QuantizationParams quantizationParams()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: long getNnApiSupportLibraryHandle()
+org.tensorflow.lite.InterpreterImpl: int getInputIndex(java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: ProcessLifecycleOwner$attach$1(androidx.lifecycle.ProcessLifecycleOwner)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: boolean resizeInput(java.lang.String,int[])
+io.flutter.plugins.sharedpreferences.SharedPreferencesPlugin: SharedPreferencesPlugin()
+io.flutter.embedding.engine.FlutterJNI: void onSurfaceChanged(int,int)
+androidx.appcompat.widget.ActionMenuView: void setOverflowIcon(android.graphics.drawable.Drawable)
+io.flutter.embedding.engine.FlutterJNI: void nativeRunBundleAndSnapshotFromLibrary(long,java.lang.String,java.lang.String,java.lang.String,android.content.res.AssetManager,java.util.List,long)
+androidx.appcompat.widget.Toolbar: int getContentInsetStartWithNavigation()
+org.tensorflow.lite.TensorFlowLite: java.lang.String schemaVersion(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+androidx.appcompat.view.menu.ActionMenuItemView: void setTitle(java.lang.CharSequence)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setSearchView(androidx.appcompat.widget.SearchView)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void release()
+org.tensorflow.lite.InterpreterImpl: void finalize()
+kotlinx.coroutines.android.AndroidDispatcherFactory: AndroidDispatcherFactory()
+androidx.recyclerview.widget.RecyclerView: void setChildDrawingOrderCallback(androidx.recyclerview.widget.RecyclerView$ChildDrawingOrderCallback)
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.DataType dataTypeOf(java.lang.Object)
+androidx.core.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.SwitchCompat: android.content.res.ColorStateList getTrackTintList()
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState[] values()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: void setAlpha(float)
+androidx.appcompat.widget.SwitchCompat: void setThumbTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setRequestInitialAccessibilityFocus(android.view.accessibility.AccessibilityNodeInfo,boolean)
+org.tensorflow.lite.InterpreterApi$Options: java.util.List getDelegates()
+androidx.recyclerview.widget.RecyclerView: long getNanoTime()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void onImage(android.media.ImageReader,android.media.Image)
+io.flutter.embedding.engine.FlutterJNI: void onSurfaceDestroyed()
+androidx.appcompat.widget.Toolbar: void setNavigationOnClickListener(android.view.View$OnClickListener)
+androidx.core.widget.PopupWindowCompat$Api23Impl: void setWindowLayoutType(android.widget.PopupWindow,int)
+androidx.appcompat.widget.Toolbar: void setSubtitle(java.lang.CharSequence)
+io.flutter.view.AccessibilityViewEmbedder: void setFlutterNodeParent(android.view.accessibility.AccessibilityNodeInfo,android.view.View,android.view.accessibility.AccessibilityNodeInfo)
+io.flutter.view.AccessibilityBridge$Flag: io.flutter.view.AccessibilityBridge$Flag valueOf(java.lang.String)
+org.tensorflow.lite.InterpreterApi: void run(java.lang.Object,java.lang.Object)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.view.Surface getSurface()
+androidx.core.view.WindowInsetsCompat$Impl: boolean isConsumed()
+androidx.core.widget.PopupWindowCompat$Api23Impl: int getWindowLayoutType(android.widget.PopupWindow)
+androidx.recyclerview.widget.RecyclerView: void setRecyclerListener(androidx.recyclerview.widget.RecyclerView$RecyclerListener)
+org.tensorflow.lite.NativeInterpreterWrapper: void addUserProvidedDelegates(org.tensorflow.lite.InterpreterImpl$Options)
+org.tensorflow.lite.NativeInterpreterWrapper: int getInputTensorIndex(long,int)
+io.flutter.embedding.engine.FlutterJNI: void nativePrefetchDefaultFontManager()
+org.tensorflow.lite.gpu.GpuDelegate: GpuDelegate(org.tensorflow.lite.gpu.GpuDelegateFactory$Options)
+androidx.appcompat.widget.AppCompatTextView: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.recyclerview.widget.RecyclerView: void setAccessibilityDelegateCompat(androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.core.content.res.ResourcesCompat$Api21Impl: android.graphics.drawable.Drawable getDrawableForDensity(android.content.res.Resources,int,int,android.content.res.Resources$Theme)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void lambda$dequeueImage$0()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: android.view.accessibility.AccessibilityNodeInfo$ExtraRenderingInfo getExtraRenderingInfo(android.view.accessibility.AccessibilityNodeInfo)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemGestureInsets()
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: void remove()
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedPreScroll(android.view.ViewParent,android.view.View,int,int,int[])
+androidx.core.widget.EdgeEffectCompat$Api21Impl: void onPull(android.widget.EdgeEffect,float,float)
+androidx.recyclerview.widget.GridLayoutManager: GridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.appcompat.widget.AppCompatImageButton: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: int getRootAlpha()
+com.baseflow.permissionhandler.PermissionHandlerPlugin: PermissionHandlerPlugin()
+androidx.appcompat.widget.AppCompatTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+org.tensorflow.lite.InterpreterApi: void resizeInput(int,int[])
+androidx.appcompat.widget.SwitchCompat: int getCompoundPaddingRight()
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getTitle()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int,boolean)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int nativeGetOutputIndex(long,java.lang.String)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: void invoke()
+androidx.appcompat.widget.LinearLayoutCompat: void setDividerDrawable(android.graphics.drawable.Drawable)
+org.tensorflow.lite.NativeInterpreterWrapper: void delete(long,long,long)
+androidx.appcompat.widget.DropDownListView: void setListSelectionHidden(boolean)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.Boolean getUseNnapiCpu()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void waitOnFence(android.media.Image)
+androidx.appcompat.widget.ActionMenuView: void setOnMenuItemClickListener(androidx.appcompat.widget.ActionMenuView$OnMenuItemClickListener)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setContainerTitle(android.view.accessibility.AccessibilityNodeInfo,java.lang.CharSequence)
+androidx.core.graphics.drawable.IconCompat$Api28Impl: int getResId(java.lang.Object)
+io.flutter.view.TextureRegistry$SurfaceProducer: android.view.Surface getForcedNewSurface()
+io.flutter.embedding.engine.FlutterJNI: void loadDartDeferredLibrary(int,java.lang.String[])
+io.flutter.embedding.engine.FlutterJNI: void ensureAttachedToNative()
+androidx.datastore.preferences.protobuf.JavaType: androidx.datastore.preferences.protobuf.JavaType valueOf(java.lang.String)
+androidx.appcompat.widget.SearchView: void setMaxWidth(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathStart(float)
+io.flutter.embedding.engine.FlutterJNI: void nativeMarkTextureFrameAvailable(long,long)
+androidx.appcompat.widget.AppCompatImageButton: void setBackgroundResource(int)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: android.util.DisplayMetrics getRearDisplayMetrics()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setMaxNumberOfDelegatedPartitions(int)
+androidx.core.content.ContextCompat$Api28Impl: java.util.concurrent.Executor getMainExecutor(android.content.Context)
+io.flutter.embedding.engine.FlutterJNI: void ensureNotAttachedToNative()
+io.flutter.embedding.engine.systemchannels.TextInputChannel$TextCapitalization: io.flutter.embedding.engine.systemchannels.TextInputChannel$TextCapitalization[] values()
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow valueOf(java.lang.String)
+androidx.core.content.res.ResourcesCompat$Api23Impl: int getColor(android.content.res.Resources,int,android.content.res.Resources$Theme)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: android.graphics.Matrix getLocalMatrix()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int getWidth()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: java.lang.String getGroupName()
+io.flutter.embedding.engine.FlutterJNI: void showOverlaySurface2()
+androidx.window.area.reflectionguard.WindowAreaComponentApi2Requirements: void startRearDisplaySession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.core.view.ViewCompat$Api26Impl: boolean restoreDefaultFocus(android.view.View)
+androidx.appcompat.view.menu.ActionMenuItemView: void setExpandedFormat(boolean)
+io.flutter.embedding.android.FlutterTextureView: void setRenderSurface(android.view.Surface)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options setRuntime(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+io.flutter.embedding.engine.FlutterJNI: boolean isAttached()
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: SurfaceTextureWrapper(android.graphics.SurfaceTexture,java.lang.Runnable)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: long id()
+androidx.core.view.ViewCompat$Api20Impl: void requestApplyInsets(android.view.View)
+androidx.appcompat.view.menu.ActionMenuItemView: void setPopupCallback(androidx.appcompat.view.menu.ActionMenuItemView$PopupCallback)
+androidx.core.view.ViewCompat$Api28Impl: java.lang.CharSequence getAccessibilityPaneTitle(android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureState: io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureState valueOf(java.lang.String)
+io.flutter.embedding.android.FlutterView: io.flutter.embedding.engine.FlutterEngine getAttachedFlutterEngine()
+androidx.core.view.ViewCompat$Api23Impl: void setScrollIndicators(android.view.View,int)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int getMaxNumberOfDelegatedPartitions()
+io.flutter.view.TextureRegistry$GLTextureConsumer: android.graphics.SurfaceTexture getSurfaceTexture()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getStrokeAlpha()
+io.flutter.embedding.engine.FlutterJNI: void setRefreshRateFPS(float)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setFillColor(int)
+io.flutter.embedding.engine.FlutterJNI: void nativeImageHeaderCallback(long,int,int)
+androidx.core.view.ViewCompat$Api20Impl: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+android.support.v4.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.AppCompatImageView: android.content.res.ColorStateList getSupportImageTintList()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetTop(android.view.DisplayCutout)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options setUseNNAPI(boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getPivotY()
+androidx.core.view.WindowInsetsCompat$Impl: void setRootViewData(androidx.core.graphics.Insets)
+org.tensorflow.lite.TensorImpl: void copyTo(java.lang.Object)
+androidx.appcompat.widget.SearchView: java.lang.CharSequence getQueryHint()
+androidx.core.view.WindowInsetsCompat$Impl: WindowInsetsCompat$Impl(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.appcompat.widget.SwitchCompat: void setTrackDrawable(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.SwitchCompat: void setSwitchTypeface(android.graphics.Typeface)
+org.tensorflow.lite.NativeInterpreterWrapper: int getInputCount(long)
+androidx.preference.internal.PreferenceImageView: void setMaxHeight(int)
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType[] values()
+androidx.appcompat.widget.ActionMenuView: android.graphics.drawable.Drawable getOverflowIcon()
+org.tensorflow.lite.gpu.CompatibilityList: org.tensorflow.lite.gpu.GpuDelegate$Options getBestOptionsForThisDevice()
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback: ImeSyncDeferringInsetsCallback$AnimationCallback(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+androidx.core.content.ContextCompat$Api21Impl: java.io.File getCodeCacheDir(android.content.Context)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl30)
+androidx.appcompat.view.menu.ExpandedMenuView: ExpandedMenuView(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.TensorImpl: int[] shape()
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onNestedFling(android.view.ViewParent,android.view.View,float,float,boolean)
+androidx.appcompat.widget.AppCompatImageView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeWidth(float)
+io.flutter.embedding.engine.FlutterJNI: void nativeOnVsync(long,long,long)
+org.tensorflow.lite.InterpreterImpl: void runForMultipleInputsOutputs(java.lang.Object[],java.util.Map)
+androidx.appcompat.widget.AppCompatImageView: void setBackgroundResource(int)
+androidx.core.widget.TextViewCompat$Api28Impl: java.lang.String[] getDigitStrings(android.icu.text.DecimalFormatSymbols)
+org.tensorflow.lite.Interpreter: org.tensorflow.lite.Tensor getOutputTensorFromSignature(java.lang.String,java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void nativeSurfaceChanged(long,int,int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathOffset()
+org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface: int getNnapiErrno()
+androidx.core.view.ViewCompat$Api26Impl: void setKeyboardNavigationCluster(android.view.View,boolean)
+androidx.preference.internal.PreferenceImageView: int getMaxWidth()
+kotlinx.coroutines.android.AndroidExceptionPreHandler: void handleException(kotlin.coroutines.CoroutineContext,java.lang.Throwable)
+androidx.appcompat.widget.ActionMenuView: int getPopupTheme()
+io.flutter.embedding.engine.FlutterJNI: boolean isCodePointRegionalIndicator(int)
+androidx.core.view.WindowInsetsCompat$Impl28: int hashCode()
+androidx.appcompat.widget.ViewStubCompat: void setLayoutResource(int)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: void checkNotClosed()
+androidx.appcompat.widget.ActionBarContainer: void setStackedBackground(android.graphics.drawable.Drawable)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.view.TextureRegistry$SurfaceProducer$Callback access$200(io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer)
+androidx.appcompat.widget.AppCompatTextView: void setPrecomputedText(androidx.core.text.PrecomputedTextCompat)
+androidx.core.widget.NestedScrollView: int getScrollRange()
+androidx.datastore.preferences.protobuf.WireFormat$JavaType: androidx.datastore.preferences.protobuf.WireFormat$JavaType valueOf(java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: void resizeInput(int,int[])
+org.tensorflow.lite.NativeInterpreterWrapper: int getOutputCount(long)
+androidx.core.widget.NestedScrollView: void setNestedScrollingEnabled(boolean)
+androidx.core.graphics.drawable.IconCompat$Api28Impl: int getType(java.lang.Object)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: android.graphics.Matrix getFinalMatrix()
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int getOutputIndex(java.lang.String)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setThreshold(int)
+io.flutter.view.AccessibilityViewEmbedder: void cacheVirtualIdMappings(android.view.View,int,int)
+androidx.appcompat.view.menu.ActionMenuItemView: void setChecked(boolean)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int nativeGetSubgraphIndex(long)
+androidx.core.content.res.FontResourcesParserCompat$Api21Impl: int getType(android.content.res.TypedArray,int)
+androidx.appcompat.view.menu.ListMenuItemView: void setIcon(android.graphics.drawable.Drawable)
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType valueOf(java.lang.String)
+org.tensorflow.lite.gpu.GpuDelegate: void deleteDelegate(long)
+androidx.appcompat.widget.Toolbar: void setLogoDescription(int)
+io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureType: io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureType[] values()
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorView: android.graphics.Matrix getPlatformViewMatrix()
+org.tensorflow.lite.TensorImpl: int[] shape(long)
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterJNI spawn(java.lang.String,java.lang.String,java.lang.String,java.util.List,long)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons valueOf(java.lang.String)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: void pushClipRRect(int,int,int,int,float[])
+org.tensorflow.lite.DataType: int c()
+androidx.appcompat.widget.LinearLayoutCompat: void setOrientation(int)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setActionBarHideOffset(int)
+io.flutter.plugins.imagepicker.ImagePickerCache$CacheType: io.flutter.plugins.imagepicker.ImagePickerCache$CacheType valueOf(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void onDisplayOverlaySurface(int,int,int,int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: android.view.WindowInsets createWindowInsetsInstance()
+io.flutter.view.AccessibilityBridge$StringAttributeType: io.flutter.view.AccessibilityBridge$StringAttributeType valueOf(java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityStopped(android.app.Activity)
+io.flutter.plugin.platform.SingleViewPresentation: io.flutter.plugin.platform.PlatformView getView()
+androidx.appcompat.widget.Toolbar: void setNavigationContentDescription(java.lang.CharSequence)
+org.tensorflow.lite.Interpreter: java.lang.String[] getSignatureInputs(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void updateRefreshRate()
+androidx.core.app.ActivityCompat$Api31Impl: boolean shouldShowRequestPermissionRationale(android.app.Activity,java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.appcompat.widget.ViewStubCompat: void setLayoutInflater(android.view.LayoutInflater)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.graphics.Insets getStableInsets()
+org.tensorflow.lite.NativeInterpreterWrapperExperimental: NativeInterpreterWrapperExperimental(java.lang.String,org.tensorflow.lite.InterpreterImpl$Options)
+io.flutter.view.AccessibilityViewEmbedder: android.view.View platformViewOfNode(int)
+io.flutter.embedding.android.TransparencyMode: io.flutter.embedding.android.TransparencyMode valueOf(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: void setLineHeight(int)
+androidx.appcompat.widget.SwitchCompat: void setTrackTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.view.ViewCompat$Api26Impl: void setFocusedByDefault(android.view.View,boolean)
+androidx.appcompat.widget.AppCompatImageView: void setImageResource(int)
+org.tensorflow.lite.NativeInterpreterWrapper: int getInputIndex(java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: void runSignature(java.util.Map,java.util.Map,java.lang.String)
+androidx.window.extensions.core.util.function.Function: java.lang.Object apply(java.lang.Object)
+androidx.appcompat.widget.SwitchCompat: android.content.res.ColorStateList getThumbTintList()
+io.flutter.embedding.engine.FlutterJNI: void updateDisplayMetrics(int,float,float,float)
+io.flutter.view.AccessibilityViewEmbedder: boolean requestSendAccessibilityEvent(android.view.View,android.view.View,android.view.accessibility.AccessibilityEvent)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setBoundsInWindow(android.view.accessibility.AccessibilityNodeInfo,android.graphics.Rect)
+androidx.core.view.ViewCompat$Api21Impl: void callCompatInsetAnimationCallback(android.view.WindowInsets,android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer$PerImageReader getOrCreatePerImageReader(android.media.ImageReader)
+androidx.core.widget.TextViewCompat$Api23Impl: android.graphics.PorterDuff$Mode getCompoundDrawableTintMode(android.widget.TextView)
+org.tensorflow.lite.TensorFlowLite: java.lang.String runtimeVersion(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+io.flutter.embedding.engine.FlutterJNI: void swapTransactions()
+io.flutter.view.AccessibilityBridge$Flag: io.flutter.view.AccessibilityBridge$Flag[] values()
+android.support.v4.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setTranslateX(float)
+io.flutter.view.TextureRegistry$SurfaceProducer: int getWidth()
+androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke: androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke[] values()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.recyclerview.widget.StaggeredGridLayoutManager: StaggeredGridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+org.tensorflow.lite.NativeInterpreterWrapper: void setCancelled(long,long,boolean)
+io.flutter.plugins.imagepicker.ImagePickerCache$CacheType: io.flutter.plugins.imagepicker.ImagePickerCache$CacheType[] values()
+io.flutter.embedding.engine.FlutterJNI: boolean nativeFlutterTextUtilsIsEmoji(int)
+io.flutter.embedding.engine.FlutterJNI: void setSemanticsEnabledInNative(boolean)
+androidx.core.widget.PopupWindowCompat$Api23Impl: void setOverlapAnchor(android.widget.PopupWindow,boolean)
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult[] values()
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback: void onPrepare(android.view.WindowInsetsAnimation)
+androidx.core.graphics.drawable.IconCompat$Api30Impl: android.graphics.drawable.Icon createWithAdaptiveBitmapContentUri(android.net.Uri)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void startRearDisplayPresentationSession(android.app.Activity,androidx.window.extensions.core.util.function.Consumer)
+androidx.core.view.ViewParentCompat$Api21Impl: void onStopNestedScroll(android.view.ViewParent,android.view.View)
+androidx.appcompat.widget.AppCompatTextView: androidx.core.text.PrecomputedTextCompat$Params getTextMetricsParamsCompat()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPaused(android.app.Activity)
+androidx.core.graphics.drawable.DrawableCompat$Api23Impl: int getLayoutDirection(android.graphics.drawable.Drawable)
+io.flutter.embedding.engine.FlutterJNI: void nativeSurfaceWindowChanged(long,android.view.Surface)
+io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$PlatformViewCreationRequest$RequestedDisplayMode: io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$PlatformViewCreationRequest$RequestedDisplayMode[] values()
+androidx.appcompat.widget.AppCompatImageButton: void setImageDrawable(android.graphics.drawable.Drawable)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.core.view.ViewCompat$Api21Impl: android.graphics.PorterDuff$Mode getBackgroundTintMode(android.view.View)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: ImeSyncDeferringInsetsCallback(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl21: boolean isConsumed()
+androidx.appcompat.widget.LinearLayoutCompat: int getVirtualChildCount()
+io.flutter.embedding.engine.FlutterJNI: void removeIsDisplayingFlutterUiListener(io.flutter.embedding.engine.renderer.FlutterUiDisplayListener)
+androidx.appcompat.widget.ButtonBarLayout: ButtonBarLayout(android.content.Context,android.util.AttributeSet)
+androidx.window.extensions.core.util.function.Consumer: void accept(java.lang.Object)
+io.flutter.embedding.engine.FlutterJNI: void nativeInvokePlatformMessageResponseCallback(long,int,java.nio.ByteBuffer,int)
+androidx.core.widget.NestedScrollView$Api21Impl: boolean getClipToPadding(android.view.ViewGroup)
+androidx.appcompat.widget.Toolbar: void setCollapsible(boolean)
+io.flutter.embedding.engine.FlutterJNI: boolean nativeFlutterTextUtilsIsEmojiModifier(int)
+org.tensorflow.lite.InterpreterImpl: void resizeInput(int,int[],boolean)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20()
+io.flutter.embedding.engine.FlutterJNI: void nativeInvokePlatformMessageEmptyResponseCallback(long,int)
+org.tensorflow.lite.InterpreterApi: org.tensorflow.lite.Tensor getOutputTensor(int)
+androidx.core.view.ViewCompat$Api21Impl: void setNestedScrollingEnabled(android.view.View,boolean)
+androidx.core.view.WindowInsetsCompat$Impl30: void copyRootViewBounds(android.view.View)
+org.tensorflow.lite.TensorImpl: boolean isByteBuffer(java.lang.Object)
+io.flutter.embedding.engine.FlutterJNI: void invokePlatformMessageEmptyResponseCallback(int)
+org.tensorflow.lite.Interpreter: Interpreter(java.io.File)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void getTransformMatrix(float[])
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.media.ImageReader createImageReader()
+io.flutter.embedding.android.FlutterSurfaceView: io.flutter.embedding.engine.renderer.FlutterRenderer getAttachedRenderer()
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime valueOf(java.lang.String)
+org.tensorflow.lite.InterpreterImpl$Options: InterpreterImpl$Options(org.tensorflow.lite.InterpreterImpl$Options)
+androidx.appcompat.widget.AppCompatImageButton: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedPreFling(android.view.View,float,float)
+io.flutter.embedding.engine.FlutterJNI: void onEndFrame()
+org.tensorflow.lite.InterpreterFactory: org.tensorflow.lite.InterpreterApi create(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterApi$Options)
+androidx.preference.PreferenceCategory: PreferenceCategory(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.InterpreterFactoryApi: org.tensorflow.lite.InterpreterApi create(java.io.File,org.tensorflow.lite.InterpreterApi$Options)
+io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureState: io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureState[] values()
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: int access$200(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+androidx.core.view.ViewCompat$Api23Impl: void setScrollIndicators(android.view.View,int,int)
+androidx.core.view.WindowInsetsCompat$Impl20: void loadReflectionField()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$OnFlingListener getOnFlingListener()
+io.flutter.embedding.engine.FlutterJNI: void unregisterTexture(long)
+io.flutter.embedding.engine.systemchannels.LifecycleChannel$AppLifecycleState: io.flutter.embedding.engine.systemchannels.LifecycleChannel$AppLifecycleState[] values()
+io.flutter.embedding.engine.FlutterJNI: boolean nativeFlutterTextUtilsIsVariationSelector(int)
+androidx.appcompat.widget.SwitchCompat: int getSwitchPadding()
+io.flutter.embedding.android.FlutterImageView$SurfaceKind: io.flutter.embedding.android.FlutterImageView$SurfaceKind[] values()
+io.flutter.embedding.engine.FlutterJNI: void setPlatformMessageHandler(io.flutter.embedding.engine.dart.PlatformMessageHandler)
+org.tensorflow.lite.gpu.GpuDelegate$Options: GpuDelegate$Options()
+androidx.core.widget.TextViewCompat$Api23Impl: void setBreakStrategy(android.widget.TextView,int)
+androidx.core.view.ViewCompat$Api26Impl: android.view.autofill.AutofillId getAutofillId(android.view.View)
+org.tensorflow.lite.TensorImpl: void copyTo(java.nio.Buffer)
+io.flutter.embedding.android.FlutterActivityLaunchConfigs$BackgroundMode: io.flutter.embedding.android.FlutterActivityLaunchConfigs$BackgroundMode valueOf(java.lang.String)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options setRuntime(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+io.flutter.embedding.engine.FlutterJNI: void registerImageTexture(long,io.flutter.view.TextureRegistry$ImageConsumer,boolean)
+org.tensorflow.lite.TensorImpl: long createSignatureOutputTensor(long,java.lang.String)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void maybeWaitOnFence(android.media.Image)
+org.tensorflow.lite.TensorImpl: int[] computeShapeOf(java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.core.view.MenuItemCompat$Api26Impl: java.lang.CharSequence getContentDescription(android.view.MenuItem)
+org.tensorflow.lite.InterpreterApi: void runForMultipleInputsOutputs(java.lang.Object[],java.util.Map)
+io.flutter.embedding.engine.FlutterJNI: void setAsyncWaitForVsyncDelegate(io.flutter.embedding.engine.FlutterJNI$AsyncWaitForVsyncDelegate)
+io.flutter.embedding.engine.FlutterJNI: io.flutter.view.FlutterCallbackInformation nativeLookupCallbackInformation(long)
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl28)
+org.tensorflow.lite.Tensor$QuantizationParams: Tensor$QuantizationParams(float,int)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsets(int)
+androidx.appcompat.widget.AppCompatImageButton: void setImageResource(int)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityCreated(android.app.Activity,android.os.Bundle)
+org.tensorflow.lite.InterpreterFactoryImpl: org.tensorflow.lite.InterpreterApi create(java.io.File,org.tensorflow.lite.InterpreterApi$Options)
+io.flutter.embedding.engine.FlutterJNI: void setAccessibilityDelegate(io.flutter.embedding.engine.FlutterJNI$AccessibilityDelegate)
+androidx.appcompat.widget.Toolbar: int getContentInsetRight()
+io.flutter.embedding.engine.FlutterJNI: void onPreEngineRestart()
+androidx.appcompat.widget.Toolbar: void setTitleTextColor(android.content.res.ColorStateList)
+androidx.appcompat.widget.Toolbar: void setCollapseIcon(android.graphics.drawable.Drawable)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: java.lang.String[] outputNames()
+androidx.appcompat.widget.Toolbar: int getTitleMarginTop()
+androidx.appcompat.widget.LinearLayoutCompat: void setBaselineAlignedChildIndex(int)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options addDelegate(org.tensorflow.lite.Delegate)
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float onPullDistance(android.widget.EdgeEffect,float,float)
+androidx.core.view.ViewCompat$Api28Impl: void addOnUnhandledKeyEventListener(android.view.View,androidx.core.view.ViewCompat$OnUnhandledKeyEventListenerCompat)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: ProcessLifecycleOwner$attach$1$onActivityPreCreated$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportImageTintMode(android.graphics.PorterDuff$Mode)
+org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface: void close()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getMinWidthMajor()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isRound()
+org.tensorflow.lite.TensorImpl: void setTo(java.lang.Object)
+org.tensorflow.lite.TensorFlowLite: void nativeDoNothing()
+androidx.appcompat.view.menu.ActionMenuItemView: androidx.appcompat.view.menu.MenuItemImpl getItemData()
+io.flutter.embedding.android.FlutterTextureView: io.flutter.embedding.engine.renderer.FlutterRenderer getAttachedRenderer()
+androidx.core.view.ViewCompat$Api29Impl: android.view.View$AccessibilityDelegate getAccessibilityDelegate(android.view.View)
+androidx.core.view.ViewCompat$Api28Impl: java.lang.Object requireViewById(android.view.View,int)
+androidx.core.widget.ImageViewCompat$Api21Impl: void setImageTintMode(android.widget.ImageView,android.graphics.PorterDuff$Mode)
+io.flutter.embedding.engine.FlutterJNI: long nativeAttach(io.flutter.embedding.engine.FlutterJNI)
+androidx.appcompat.widget.AppCompatTextView: void setTextClassifier(android.view.textclassifier.TextClassifier)
+androidx.core.view.ViewCompat$Api21Impl: boolean hasNestedScrollingParent(android.view.View)
+androidx.core.view.VelocityTrackerCompat$Api34Impl: float getAxisVelocity(android.view.VelocityTracker,int)
+org.tensorflow.lite.Interpreter: void run(java.lang.Object,java.lang.Object)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SoundType: io.flutter.embedding.engine.systemchannels.PlatformChannel$SoundType valueOf(java.lang.String)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void pruneImageReaderQueue()
+androidx.appcompat.widget.AppCompatTextView: int[] getAutoSizeTextAvailableSizes()
+io.flutter.plugins.imagepicker.ImagePickerDelegate$CameraDevice: io.flutter.plugins.imagepicker.ImagePickerDelegate$CameraDevice valueOf(java.lang.String)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: void allocateTensorsIfNeeded()
+androidx.core.widget.TextViewCompat$Api24Impl: android.icu.text.DecimalFormatSymbols getInstance(java.util.Locale)
+org.tensorflow.lite.TensorImpl: void writeScalar(long,java.lang.Object)
+androidx.core.view.ViewCompat$Api29Impl: void saveAttributeDataForStyleable(android.view.View,android.content.Context,int[],android.util.AttributeSet,android.content.res.TypedArray,int,int)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: androidx.window.extensions.area.ExtensionWindowAreaPresentation getRearDisplayPresentation()
+androidx.appcompat.widget.Toolbar: int getTitleMarginEnd()
+androidx.appcompat.view.menu.ListMenuItemView: android.view.LayoutInflater getInflater()
+org.tensorflow.lite.Interpreter: void runSignature(java.util.Map,java.util.Map,java.lang.String)
+androidx.appcompat.widget.AppCompatImageView: void setImageBitmap(android.graphics.Bitmap)
+androidx.core.view.WindowInsetsCompat$TypeImpl30: int toPlatformType(int)
+androidx.core.widget.NestedScrollView: void setOnScrollChangeListener(androidx.core.widget.NestedScrollView$OnScrollChangeListener)
+org.tensorflow.lite.NativeInterpreterWrapper: void run(long,long)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+io.flutter.view.TextureRegistry$SurfaceTextureEntry: android.graphics.SurfaceTexture surfaceTexture()
+androidx.core.app.ActivityCompat$Api32Impl: boolean shouldShowRequestPermissionRationale(android.app.Activity,java.lang.String)
+androidx.core.widget.TextViewCompat$Api28Impl: void setFirstBaselineToTopHeight(android.widget.TextView,int)
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.TensorImpl fromIndex(long,int)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: double deltaMillis(long)
+androidx.appcompat.widget.LinearLayoutCompat: void setBaselineAligned(boolean)
+androidx.core.view.ViewCompat$Api21Impl: void setZ(android.view.View,float)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: androidx.core.view.WindowInsetsCompat build()
+org.tensorflow.lite.NativeInterpreterWrapper: int getInputTensorCount()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPrePaused(android.app.Activity)
+org.tensorflow.lite.nnapi.NnApiDelegate: long getNativeHandle()
+androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView: void setSelector(android.graphics.drawable.Drawable)
+io.flutter.view.TextureRegistry$ImageTextureEntry: void pushImage(android.media.Image)
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime: java.lang.Exception getException()
+androidx.recyclerview.widget.RecyclerView: int getBaseline()
+io.flutter.embedding.engine.FlutterJNI: void nativeRegisterTexture(long,long,java.lang.ref.WeakReference)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String getAcceleratorName()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void scheduleFrame()
+org.tensorflow.lite.gpu.GpuDelegate: long createDelegate(boolean,boolean,int,java.lang.String,java.lang.String)
+androidx.appcompat.widget.LinearLayoutCompat: int getBaseline()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setWindowCallback(android.view.Window$Callback)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setPivotY(float)
+io.flutter.view.AccessibilityBridge$Action: io.flutter.view.AccessibilityBridge$Action[] values()
+androidx.appcompat.view.menu.ExpandedMenuView: int getWindowAnimations()
+io.flutter.view.AccessibilityViewEmbedder: AccessibilityViewEmbedder(android.view.View,int)
+androidx.appcompat.widget.LinearLayoutCompat: int getDividerPadding()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.SwitchCompat: void setShowText(boolean)
+androidx.core.widget.ImageViewCompat$Api21Impl: android.graphics.PorterDuff$Mode getImageTintMode(android.widget.ImageView)
+io.flutter.embedding.engine.FlutterJNI: void nativeUnregisterTexture(long,long)
+androidx.appcompat.widget.ButtonBarLayout: int getMinimumHeight()
+androidx.appcompat.widget.Toolbar: void setSubtitle(int)
+org.tensorflow.lite.Tensor: java.lang.String name()
+io.flutter.embedding.engine.FlutterOverlaySurface: int getId()
+org.tensorflow.lite.InterpreterImpl: InterpreterImpl(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterImpl$Options)
+androidx.core.widget.NestedScrollView: void setSmoothScrollingEnabled(boolean)
+org.tensorflow.lite.TensorImpl: int computeNumElements(int[])
+org.tensorflow.lite.InterpreterApi: int getInputTensorCount()
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: android.content.Context getPresentationContext()
+androidx.appcompat.widget.AppCompatImageButton: void setImageBitmap(android.graphics.Bitmap)
+androidx.preference.CheckBoxPreference: CheckBoxPreference(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: void nativeAllocateTensors(long,long)
+androidx.recyclerview.widget.RecyclerView: void setHasFixedSize(boolean)
+androidx.appcompat.widget.Toolbar: void setLogo(int)
+io.flutter.view.AccessibilityViewEmbedder: void copyAccessibilityFields(android.view.accessibility.AccessibilityNodeInfo,android.view.accessibility.AccessibilityNodeInfo)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void removeRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.WindowInsetsAnimation$Callback getAnimationCallback()
+androidx.appcompat.widget.Toolbar: int getTitleMarginBottom()
+org.tensorflow.lite.NativeSignatureRunnerWrapper: boolean nativeResizeInput(long,long,java.lang.String,int[])
+androidx.appcompat.widget.SwitchCompat: void setThumbDrawable(android.graphics.drawable.Drawable)
+androidx.datastore.preferences.protobuf.Writer$FieldOrder: androidx.datastore.preferences.protobuf.Writer$FieldOrder[] values()
+org.tensorflow.lite.Interpreter$Options: Interpreter$Options()
+org.tensorflow.lite.TensorFlowLite: java.util.logging.Logger access$000()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getMinWidthMinor()
+org.tensorflow.lite.NativeInterpreterWrapper: long createCancellationFlag(long)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl29)
+androidx.core.widget.NestedScrollView: NestedScrollView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewCompat$Api28Impl: void removeOnUnhandledKeyEventListener(android.view.View,androidx.core.view.ViewCompat$OnUnhandledKeyEventListenerCompat)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setScaleY(float)
+org.tensorflow.lite.TensorImpl: int numElements()
+org.tensorflow.lite.InterpreterFactoryImpl: InterpreterFactoryImpl()
+org.tensorflow.lite.Interpreter: void resizeInput(int,int[],boolean)
+androidx.appcompat.widget.Toolbar: void setTitleTextColor(int)
+androidx.core.view.ViewCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.View)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: long createDelegate(int,java.lang.String,java.lang.String,java.lang.String,int,boolean,boolean,boolean,long)
+org.tensorflow.lite.gpu.GpuDelegateNative: GpuDelegateNative()
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event valueOf(java.lang.String)
+androidx.appcompat.widget.AppCompatImageButton: android.content.res.ColorStateList getSupportImageTintList()
+org.tensorflow.lite.NativeSignatureRunnerWrapper: java.lang.String[] nativeInputNames(long)
+androidx.recyclerview.widget.RecyclerView: void setItemAnimator(androidx.recyclerview.widget.RecyclerView$ItemAnimator)
+androidx.appcompat.widget.FitWindowsFrameLayout: FitWindowsFrameLayout(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.AppCompatTextView: void setAutoSizeTextTypeWithDefaults(int)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetStart()
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl getInputTensor(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: void setRootAlpha(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getTranslateY()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl(androidx.core.view.WindowInsetsCompat)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.media.ImageReader createImageReader29()
+org.tensorflow.lite.TensorImpl: java.nio.ByteBuffer buffer(long)
+org.tensorflow.lite.TensorImpl: void throwIfTypeIsIncompatible(java.lang.Object)
+androidx.appcompat.widget.SwitchCompat: int getThumbTextPadding()
+androidx.core.view.WindowInsetsCompat$Impl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+org.tensorflow.lite.TensorImpl: long create(long,int,int)
+org.tensorflow.lite.Tensor: int index()
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.TensorImpl fromSignatureOutput(long,java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl getOutputTensor(java.lang.String,java.lang.String)
+org.tensorflow.lite.TensorImpl: void throwIfSrcShapeIsIncompatible(java.lang.Object)
+androidx.appcompat.widget.AppCompatTextView: void setFirstBaselineToTopHeight(int)
+io.flutter.embedding.engine.FlutterJNI: boolean nativeIsSurfaceControlEnabled(long)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer$PerImage dequeueImage()
+androidx.appcompat.widget.LinearLayoutCompat: void setWeightSum(float)
+androidx.appcompat.widget.SwitchCompat: int getThumbScrollRange()
+org.tensorflow.lite.TensorFlowLite: java.lang.String schemaVersion()
+androidx.core.view.ViewCompat$Api26Impl: void setImportantForAutofill(android.view.View,int)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+kotlin.random.Random: Random()
+androidx.appcompat.widget.SearchView: SearchView(android.content.Context)
+androidx.preference.MultiSelectListPreference: MultiSelectListPreference(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.engine.FlutterJNI: boolean isCodePointVariantSelector(int)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void inflate(android.graphics.drawable.Drawable,android.content.res.Resources,org.xmlpull.v1.XmlPullParser,android.util.AttributeSet,android.content.res.Resources$Theme)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack$FlutterMutatorType: io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack$FlutterMutatorType[] values()
+io.flutter.embedding.engine.FlutterJNI: void dispatchPointerDataPacket(java.nio.ByteBuffer,int)
+androidx.appcompat.widget.Toolbar: void setCollapseContentDescription(int)
+io.flutter.plugin.editing.TextInputPlugin$InputTarget$Type: io.flutter.plugin.editing.TextInputPlugin$InputTarget$Type[] values()
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeMinTextSize()
+androidx.recyclerview.widget.RecyclerView: void setClipToPadding(boolean)
+kotlinx.coroutines.android.AndroidDispatcherFactory: int getLoadPriority()
+org.tensorflow.lite.NativeInterpreterWrapper: void close()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostResumed(android.app.Activity)
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getSignatureInputs(java.lang.String)
+org.tensorflow.lite.RuntimeFlavor: RuntimeFlavor(java.lang.String,int)
+androidx.preference.SwitchPreferenceCompat: SwitchPreferenceCompat(android.content.Context,android.util.AttributeSet)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VectorDrawableCompatState: int getChangingConfigurations()
+androidx.appcompat.widget.AppCompatImageView: void setImageURI(android.net.Uri)
+androidx.appcompat.widget.SwitchCompat: void setTrackResource(int)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: void pushClipRect(int,int,int,int)
+org.tensorflow.lite.InterpreterFactoryApi: java.lang.String runtimeVersion()
+androidx.core.view.WindowInsetsCompat$Impl21: void setStableInsets(androidx.core.graphics.Insets)
+io.flutter.plugin.platform.PlatformViewWrapper: android.view.ViewTreeObserver$OnGlobalFocusChangeListener getActiveFocusListener()
+io.flutter.embedding.engine.FlutterJNI: void endFrame2()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTintMode(android.graphics.drawable.Drawable,android.graphics.PorterDuff$Mode)
+io.flutter.embedding.engine.FlutterJNI: boolean isCodePointEmojiModifierBase(int)
+org.tensorflow.lite.InterpreterFactoryImpl: java.lang.String nativeRuntimeVersion()
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: InterpreterApi$Options$TfLiteRuntime(java.lang.String,int)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetEnd()
+io.flutter.embedding.android.FlutterView: void setVisibility(int)
+androidx.core.content.ContextCompat$Api21Impl: android.graphics.drawable.Drawable getDrawable(android.content.Context,int)
+io.flutter.plugins.imagepicker.ImagePickerPlugin: ImagePickerPlugin()
+io.flutter.plugin.platform.PlatformViewWrapper: void setLayoutParams(android.widget.FrameLayout$LayoutParams)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getCollectionItemColumnTitle(java.lang.Object)
+io.flutter.plugins.imagepicker.Messages$CacheRetrievalType: io.flutter.plugins.imagepicker.Messages$CacheRetrievalType valueOf(java.lang.String)
+androidx.core.app.RemoteActionCompat: RemoteActionCompat()
+org.tensorflow.lite.InterpreterApi: void allocateTensors()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+org.tensorflow.lite.InterpreterFactoryImpl: java.lang.String schemaVersion()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setIcon(int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getVisibleInsets(android.view.View)
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options setUseNNAPI(boolean)
+org.tensorflow.lite.NativeInterpreterWrapper: void addDelegates(org.tensorflow.lite.InterpreterImpl$Options)
+androidx.exifinterface.media.ExifInterfaceUtils$Api21Impl: void close(java.io.FileDescriptor)
+io.flutter.embedding.engine.FlutterJNI: void nativeDeferredComponentInstallFailure(int,java.lang.String,boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean equals(java.lang.Object)
+androidx.appcompat.widget.ActionMenuView: void setPopupTheme(int)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int numImageReaders()
+androidx.appcompat.widget.LinearLayoutCompat: void setShowDividers(int)
+androidx.appcompat.view.menu.ActionMenuItemView: void setCheckable(boolean)
+io.flutter.view.TextureRegistry$SurfaceProducer: void scheduleFrame()
+androidx.appcompat.widget.ActionMenuView: int getWindowAnimations()
+io.flutter.view.TextureRegistry$SurfaceProducer: long id()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$DeviceOrientation: io.flutter.embedding.engine.systemchannels.PlatformChannel$DeviceOrientation[] values()
+androidx.appcompat.widget.ActionMenuView: ActionMenuView(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.engine.FlutterJNI: void handlePlatformMessage(java.lang.String,java.nio.ByteBuffer,int,long)
+androidx.recyclerview.widget.RecyclerView: androidx.core.view.NestedScrollingChildHelper getScrollingChildHelper()
+android.support.v4.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+io.flutter.embedding.engine.FlutterJNI: void setPlatformViewsController2(io.flutter.plugin.platform.PlatformViewsController2)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.WindowInsets access$502(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback,android.view.WindowInsets)
+androidx.appcompat.widget.ActionBarContextView: void setTitleOptional(boolean)
+io.flutter.embedding.engine.FlutterJNI: void onDisplayPlatformView(int,int,int,int,int,int,int,io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack)
+org.tensorflow.lite.Tensor: int[] shapeSignature()
+io.flutter.embedding.engine.FlutterJNI: void invokePlatformMessageResponseCallback(int,java.nio.ByteBuffer,int)
+androidx.core.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreDestroyed(android.app.Activity)
+org.tensorflow.lite.Interpreter: org.tensorflow.lite.Tensor getOutputTensor(int)
+io.flutter.embedding.engine.FlutterJNI: void applyTransactions()
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setImeVisibility(boolean)
+androidx.appcompat.widget.FitWindowsLinearLayout: FitWindowsLinearLayout(android.content.Context,android.util.AttributeSet)
+androidx.preference.internal.PreferenceImageView: void setMaxWidth(int)
+io.flutter.embedding.android.FlutterView: io.flutter.embedding.android.FlutterImageView getCurrentImageSurface()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathEnd(float)
+androidx.appcompat.widget.LinearLayoutCompat: android.graphics.drawable.Drawable getDividerDrawable()
+androidx.recyclerview.widget.LinearLayoutManager: LinearLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+org.tensorflow.lite.NativeInterpreterWrapper: NativeInterpreterWrapper(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterImpl$Options)
+io.flutter.embedding.engine.FlutterJNI: void detachFromNativeAndReleaseResources()
+androidx.tracing.TraceApi29Impl: boolean isEnabled()
+org.tensorflow.lite.InterpreterApi$Options: boolean getUseNNAPI()
+androidx.appcompat.widget.SwitchCompat: void setTextOff(java.lang.CharSequence)
+io.flutter.view.TextureRegistry$SurfaceProducer: void release()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPreCreated(android.app.Activity,android.os.Bundle)
+androidx.appcompat.widget.LinearLayoutCompat: int getShowDividers()
+androidx.core.view.VelocityTrackerCompat$Api34Impl: boolean isAxisSupported(android.view.VelocityTracker,int)
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.NativeSignatureRunnerWrapper getSignatureRunnerWrapper(java.lang.String)
+io.flutter.view.TextureRegistry$SurfaceLifecycle: io.flutter.view.TextureRegistry$SurfaceLifecycle valueOf(java.lang.String)
+androidx.core.view.ViewCompat$Api21Impl: boolean startNestedScroll(android.view.View,int)
+androidx.recyclerview.widget.RecyclerView: void setScrollState(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat getChild(android.view.accessibility.AccessibilityNodeInfo,int,int)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.View access$402(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback,android.view.View)
+androidx.appcompat.widget.SearchView: void setOnQueryTextFocusChangeListener(android.view.View$OnFocusChangeListener)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl()
+androidx.core.view.WindowInsetsCompat$Impl28: boolean equals(java.lang.Object)
+androidx.core.widget.TextViewCompat$Api23Impl: int getBreakStrategy(android.widget.TextView)
+androidx.appcompat.widget.SearchView: void setOnSuggestionListener(androidx.appcompat.widget.SearchView$OnSuggestionListener)
+androidx.appcompat.widget.ActionBarContainer: void setTransitioning(boolean)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getSubtitle()
+androidx.appcompat.widget.SwitchCompat: void setSwitchPadding(int)
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode[] values()
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime: org.tensorflow.lite.InterpreterFactoryApi getFactory()
+androidx.datastore.preferences.protobuf.WireFormat$FieldType: androidx.datastore.preferences.protobuf.WireFormat$FieldType[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getSignatureKeys(long)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: SurfaceTextureWrapper(android.graphics.SurfaceTexture)
+androidx.appcompat.widget.Toolbar: void setTitle(java.lang.CharSequence)
+io.flutter.embedding.engine.FlutterJNI: boolean IsSurfaceControlEnabled()
+io.flutter.embedding.engine.FlutterJNI: void nativeNotifyLowMemoryWarning(long)
+androidx.appcompat.widget.Toolbar: void setTitleMarginBottom(int)
+io.flutter.view.TextureRegistry$SurfaceProducer: int getHeight()
+org.tensorflow.lite.TensorImpl: java.lang.String name(long)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetLeft()
+io.flutter.embedding.engine.FlutterJNI: void handlePlatformMessageResponse(int,java.nio.ByteBuffer)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: long id()
+androidx.appcompat.widget.AppCompatImageButton: android.graphics.PorterDuff$Mode getSupportImageTintMode()
+org.tensorflow.lite.InterpreterImpl$Options: InterpreterImpl$Options()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setQueryFromAppProcessEnabled(android.view.accessibility.AccessibilityNodeInfo,android.view.View,boolean)
+androidx.core.app.ActivityCompat$Api23Impl: void onSharedElementsReady(java.lang.Object)
+androidx.appcompat.widget.Toolbar: androidx.appcompat.widget.DecorToolbar getWrapper()
+androidx.recyclerview.widget.RecyclerView: void setOnScrollListener(androidx.recyclerview.widget.RecyclerView$OnScrollListener)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: java.lang.String getPathName()
+io.flutter.plugins.flutter_plugin_android_lifecycle.FlutterAndroidLifecyclePlugin: FlutterAndroidLifecyclePlugin()
+androidx.core.view.ViewConfigurationCompat$Api28Impl: int getScaledHoverSlop(android.view.ViewConfiguration)
+androidx.appcompat.view.menu.ListMenuItemView: void setCheckable(boolean)
+android.support.v4.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void releaseInternal()
+io.flutter.embedding.engine.FlutterJNI: void nativeLoadDartDeferredLibrary(long,int,java.lang.String[])
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.DataType dataType()
+org.tensorflow.lite.TensorImpl: void throwIfDstShapeIsIncompatible(java.lang.Object)
+org.tensorflow.lite.NativeInterpreterWrapper: boolean resizeInput(long,long,int,int[],boolean)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$RecycledViewPool getRecycledViewPool()
+androidx.window.core.VerificationMode: androidx.window.core.VerificationMode valueOf(java.lang.String)
+androidx.appcompat.widget.LinearLayoutCompat: int getOrientation()
+androidx.recyclerview.widget.RecyclerView: int getScrollState()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setShortcut(android.view.MenuItem,char,char,int,int)
+androidx.datastore.preferences.protobuf.Writer$FieldOrder: androidx.datastore.preferences.protobuf.Writer$FieldOrder valueOf(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathStart()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetLeft(android.view.DisplayCutout)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+io.flutter.embedding.engine.FlutterJNI: android.graphics.Bitmap decodeImage(java.nio.ByteBuffer,long)
+org.tensorflow.lite.NativeInterpreterWrapper: org.tensorflow.lite.TensorImpl getOutputTensor(int)
+androidx.appcompat.widget.SearchView: void setOnCloseListener(androidx.appcompat.widget.SearchView$OnCloseListener)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: long getNativeHandle()
+org.tensorflow.lite.NativeInterpreterWrapper: int getExecutionPlanLength()
+androidx.appcompat.widget.Toolbar: void setContentInsetStartWithNavigation(int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPaused(android.app.Activity)
+io.flutter.view.AccessibilityBridge$TextDirection: io.flutter.view.AccessibilityBridge$TextDirection[] values()
+io.flutter.embedding.engine.FlutterJNI: void nativeSetSemanticsEnabled(long,boolean)
+androidx.appcompat.widget.SearchView: int getPreferredWidth()
+androidx.core.view.ViewCompat$Api21Impl: float getElevation(android.view.View)
+androidx.appcompat.widget.Toolbar: int getContentInsetEnd()
+io.flutter.embedding.engine.systemchannels.SettingsChannel$PlatformBrightness: io.flutter.embedding.engine.systemchannels.SettingsChannel$PlatformBrightness valueOf(java.lang.String)
+androidx.appcompat.widget.SwitchCompat: int getCompoundPaddingLeft()
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: boolean shouldUpdate()
+org.tensorflow.lite.gpu.CompatibilityList: void deleteCompatibilityList(long)
+org.tensorflow.lite.Interpreter: int getInputIndex(java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void applyInsetTypes()
+androidx.appcompat.widget.AppCompatTextView: java.lang.CharSequence getText()
+io.flutter.embedding.engine.FlutterJNI: void nativeDestroy(long)
+androidx.appcompat.widget.AppCompatTextView: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.preference.internal.PreferenceImageView: PreferenceImageView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewCompat$Api21Impl: void stopNestedScroll(android.view.View)
+org.tensorflow.lite.nnapi.NnApiDelegate: int getNnapiErrno()
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isRound()
+androidx.core.graphics.drawable.IconCompat$Api28Impl: android.net.Uri getUri(java.lang.Object)
+androidx.core.widget.TextViewCompat$Api23Impl: int getHyphenationFrequency(android.widget.TextView)
+androidx.appcompat.widget.LinearLayoutCompat: int getGravity()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostStarted(android.app.Activity)
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.graphics.drawable.Drawable loadDrawable(android.graphics.drawable.Icon,android.content.Context)
+org.tensorflow.lite.DataType: org.tensorflow.lite.DataType valueOf(java.lang.String)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: boolean canApplyTheme(android.graphics.drawable.Drawable)
+org.tensorflow.lite.InterpreterApi: void close()
+androidx.appcompat.widget.AppCompatImageView: void setSupportImageTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setWindowTitle(java.lang.CharSequence)
+androidx.appcompat.widget.Toolbar: void setOverflowIcon(android.graphics.drawable.Drawable)
+org.tensorflow.lite.TensorImpl: void writeMultiDimensionalArray(long,java.lang.Object)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: void pushClipPath(android.graphics.Path)
+io.flutter.embedding.engine.FlutterJNI: void onSurfaceCreated(android.view.Surface)
+androidx.core.widget.TextViewCompat$Api28Impl: java.lang.CharSequence castToCharSequence(android.text.PrecomputedText)
+io.flutter.embedding.engine.FlutterJNI: java.lang.String[] computePlatformResolvedLocale(java.lang.String[])
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void markDirty()
+androidx.core.view.ViewCompat$Api21Impl: void setTransitionName(android.view.View,java.lang.String)
+io.flutter.embedding.android.KeyData$DeviceType: io.flutter.embedding.android.KeyData$DeviceType[] values()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: void setPathData(androidx.core.graphics.PathParser$PathDataNode[])
+androidx.core.view.ViewCompat$Api21Impl: void setElevation(android.view.View,float)
+androidx.appcompat.widget.DialogTitle: DialogTitle(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.InterpreterImpl: void run(java.lang.Object,java.lang.Object)
+androidx.appcompat.widget.SwitchCompat: android.graphics.drawable.Drawable getThumbDrawable()
+org.tensorflow.lite.Tensor: org.tensorflow.lite.DataType dataType()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setBackgroundResource(int)
+org.tensorflow.lite.NativeInterpreterWrapper: int getOutputTensorIndex(long,int)
+io.flutter.embedding.android.KeyData$Type: io.flutter.embedding.android.KeyData$Type[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: void init(long,long,org.tensorflow.lite.InterpreterImpl$Options)
+androidx.appcompat.widget.ActionBarContainer: void setTabContainer(androidx.appcompat.widget.ScrollingTabContainerView)
+org.tensorflow.lite.InterpreterImpl: int getExecutionPlanLength()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.SwitchCompat: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int getInputIndex(java.lang.String)
+androidx.appcompat.widget.ActionBarContextView: int getContentHeight()
+androidx.recyclerview.widget.RecyclerView: int getMaxFlingVelocity()
+io.flutter.embedding.engine.FlutterJNI: void removeEngineLifecycleListener(io.flutter.embedding.engine.FlutterEngine$EngineLifecycleListener)
+androidx.core.view.ViewCompat$Api21Impl: void setBackgroundTintMode(android.view.View,android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.ActionMenuView: android.view.Menu getMenu()
+androidx.datastore.preferences.protobuf.WireFormat$FieldType: androidx.datastore.preferences.protobuf.WireFormat$FieldType valueOf(java.lang.String)
+org.tensorflow.lite.TensorImpl: int index()
+androidx.core.view.WindowInsetsCompat$Impl20: void copyRootViewBounds(android.view.View)
+androidx.core.view.VelocityTrackerCompat$Api34Impl: float getAxisVelocity(android.view.VelocityTracker,int,int)
+org.tensorflow.lite.gpu.CompatibilityList: void close()
+org.tensorflow.lite.gpu.GpuDelegate: GpuDelegate()
+androidx.appcompat.widget.Toolbar: int getTitleMarginStart()
+org.tensorflow.lite.NativeInterpreterWrapper: void resizeInput(int,int[],boolean)
+androidx.datastore.preferences.protobuf.FieldType: androidx.datastore.preferences.protobuf.FieldType[] values()
+androidx.appcompat.widget.AppCompatTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType[] values()
+org.tensorflow.lite.InterpreterApi$Options: boolean isCancellable()
+androidx.core.view.ViewCompat$Api28Impl: boolean isScreenReaderFocusable(android.view.View)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SoundType: io.flutter.embedding.engine.systemchannels.PlatformChannel$SoundType[] values()
+io.flutter.embedding.engine.FlutterJNI: void nativeUpdateJavaAssetManager(long,android.content.res.AssetManager,java.lang.String)
+androidx.appcompat.widget.ActionBarContainer: ActionBarContainer(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.android.FlutterView: android.view.accessibility.AccessibilityNodeProvider getAccessibilityNodeProvider()
+org.tensorflow.lite.TensorImpl: TensorImpl(long)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: androidx.core.view.WindowInsetsCompat build()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiOverlay: io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiOverlay[] values()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setMinDurationBetweenContentChangeMillis(android.view.accessibility.AccessibilityNodeInfo,long)
+androidx.core.view.ViewCompat$Api26Impl: void setNextClusterForwardId(android.view.View,int)
+org.tensorflow.lite.TensorImpl: int quantizationZeroPoint(long)
+androidx.appcompat.widget.SearchView: int getPreferredHeight()
+androidx.core.view.ViewCompat$Api29Impl: void setSystemGestureExclusionRects(android.view.View,java.util.List)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setContentDescription(android.view.MenuItem,java.lang.CharSequence)
+org.tensorflow.lite.R: R()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setExecutionPreference(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getFillAlpha()
+io.flutter.embedding.engine.FlutterJNI: void setDeferredComponentManager(io.flutter.embedding.engine.deferredcomponents.DeferredComponentManager)
+androidx.appcompat.view.menu.ActionMenuItemView: void setIcon(android.graphics.drawable.Drawable)
+androidx.profileinstaller.ProfileInstallReceiver: ProfileInstallReceiver()
+org.tensorflow.lite.Tensor: int numElements()
+androidx.recyclerview.widget.RecyclerView: int getMinFlingVelocity()
+io.flutter.plugins.imagepicker.ImagePickerDelegate$CameraDevice: io.flutter.plugins.imagepicker.ImagePickerDelegate$CameraDevice[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: long deleteCancellationFlag(long)
+androidx.core.graphics.drawable.IconCompat$Api26Impl: android.graphics.drawable.Icon createWithAdaptiveBitmap(android.graphics.Bitmap)
+io.flutter.embedding.engine.FlutterJNI: void dispatchSemanticsAction(int,int,java.nio.ByteBuffer,int)
+org.tensorflow.lite.NativeInterpreterWrapper: NativeInterpreterWrapper(java.nio.ByteBuffer)
+io.flutter.embedding.engine.FlutterJNI: void addIsDisplayingFlutterUiListener(io.flutter.embedding.engine.renderer.FlutterUiDisplayListener)
+org.tensorflow.lite.gpu.GpuDelegateNative: void init()
+org.tensorflow.lite.nnapi.NnApiDelegate: void initWithInterpreterFactoryApi(org.tensorflow.lite.InterpreterFactoryApi)
+androidx.core.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.recyclerview.widget.RecyclerView: void setItemViewCacheSize(int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostResumed(android.app.Activity)
+androidx.core.view.ViewCompat$Api29Impl: android.view.contentcapture.ContentCaptureSession getContentCaptureSession(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+org.tensorflow.lite.nnapi.NnApiDelegate: void checkNotClosed()
+org.tensorflow.lite.NativeInterpreterWrapper: long createModelWithBuffer(java.nio.ByteBuffer,long)
+androidx.appcompat.widget.Toolbar: android.content.Context getPopupContext()
+io.flutter.plugin.platform.SingleViewPresentation: io.flutter.plugin.platform.SingleViewPresentation$PresentationState detachState()
+io.flutter.embedding.android.FlutterImageView: io.flutter.embedding.engine.renderer.FlutterRenderer getAttachedRenderer()
+androidx.core.view.WindowInsetsCompat$Impl: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+org.tensorflow.lite.Interpreter: void resetVariableTensors()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: int getFillColor()
+io.flutter.plugin.platform.SingleViewPresentation: SingleViewPresentation(android.content.Context,android.view.Display,io.flutter.plugin.platform.AccessibilityEventsDelegate,io.flutter.plugin.platform.SingleViewPresentation$PresentationState,android.view.View$OnFocusChangeListener,boolean)
+androidx.appcompat.widget.SwitchCompat: android.graphics.PorterDuff$Mode getTrackTintMode()
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedScroll(android.view.View,int,int,int,int,int[])
+androidx.appcompat.widget.ActionBarOverlayLayout: void setHideOnContentScrollEnabled(boolean)
+org.tensorflow.lite.InterpreterFactoryImpl: java.lang.String nativeSchemaVersion()
+androidx.appcompat.widget.SwitchCompat: void setThumbPosition(float)
+androidx.core.view.ViewConfigurationCompat$Api34Impl: int getScaledMinimumFlingVelocity(android.view.ViewConfiguration,int,int,int)
+androidx.appcompat.widget.ActionBarContainer: void setVisibility(int)
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+org.tensorflow.lite.Tensor: java.nio.ByteBuffer asReadOnlyBuffer()
+androidx.core.view.WindowInsetsCompat$Impl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostCreated(android.app.Activity,android.os.Bundle)
+org.tensorflow.lite.TensorImpl: void close()
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onDeviceStateChanged(androidx.window.sidecar.SidecarDeviceState)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: int getStrokeColor()
+androidx.appcompat.widget.LinearLayoutCompat: void setHorizontalGravity(int)
+androidx.core.view.WindowInsetsCompat$Impl: boolean equals(java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.core.view.ViewCompat$Api30Impl: void setStateDescription(android.view.View,java.lang.CharSequence)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart valueOf(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void nativeDispatchEmptyPlatformMessage(long,java.lang.String,int)
+org.tensorflow.lite.TensorImpl: void refreshShape()
+io.flutter.plugins.imagepicker.Messages$SourceType: io.flutter.plugins.imagepicker.Messages$SourceType valueOf(java.lang.String)
+org.tensorflow.lite.TensorImpl: java.nio.ByteBuffer buffer()
+org.tensorflow.lite.NativeInterpreterWrapper: int getExecutionPlanLength(long)
+androidx.core.widget.NestedScrollView: int getNestedScrollAxes()
+androidx.appcompat.widget.ViewStubCompat: void setVisibility(int)
+androidx.core.view.ViewCompat$Api26Impl: void addKeyboardNavigationClusters(android.view.View,java.util.Collection,int)
+androidx.profileinstaller.ProfileInstallerInitializer: ProfileInstallerInitializer()
+io.flutter.view.AccessibilityViewEmbedder: boolean onAccessibilityHoverEvent(int,android.view.MotionEvent)
+androidx.window.area.reflectionguard.WindowAreaComponentApi2Requirements: void addRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+io.flutter.plugin.platform.SingleViewPresentation: void onCreate(android.os.Bundle)
+androidx.appcompat.view.menu.ListMenuItemView: androidx.appcompat.view.menu.MenuItemImpl getItemData()
+androidx.appcompat.widget.LinearLayoutCompat: void setMeasureWithLargestChildEnabled(boolean)
+io.flutter.embedding.engine.FlutterJNI: void nativeScheduleFrame(long)
+androidx.preference.PreferenceGroup: PreferenceGroup(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.engine.plugins.lifecycle.HiddenLifecycleReference: androidx.lifecycle.Lifecycle getLifecycle()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void onTrimMemory(int)
+androidx.appcompat.widget.ActionBarContextView: java.lang.CharSequence getSubtitle()
+androidx.core.view.ViewCompat$Api29Impl: void setContentCaptureSession(android.view.View,androidx.core.view.contentcapture.ContentCaptureSessionCompat)
+androidx.core.widget.TextViewCompat$Api23Impl: void setCompoundDrawableTintList(android.widget.TextView,android.content.res.ColorStateList)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.appcompat.widget.SearchView: int getMaxWidth()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsForType(int,boolean)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: NativeSignatureRunnerWrapper(long,long,java.lang.String)
+androidx.appcompat.widget.ActionBarContextView: void setCustomView(android.view.View)
+io.flutter.plugins.imagepicker.Messages$SourceType: io.flutter.plugins.imagepicker.Messages$SourceType[] values()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.appcompat.widget.ActionMenuView: void setExpandedActionViewsExclusive(boolean)
+androidx.appcompat.widget.Toolbar: void setCollapseContentDescription(java.lang.CharSequence)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: java.lang.String[] nativeOutputNames(long)
+io.flutter.view.TextureRegistry$SurfaceTextureEntry$-CC: void $default$setOnTrimMemoryListener(io.flutter.view.TextureRegistry$SurfaceTextureEntry,io.flutter.view.TextureRegistry$OnTrimMemoryListener)
+org.tensorflow.lite.NativeInterpreterWrapper: NativeInterpreterWrapper(java.lang.String,org.tensorflow.lite.InterpreterImpl$Options)
+org.tensorflow.lite.TensorFlowLite$RuntimeFromApplication: TensorFlowLite$RuntimeFromApplication()
+io.flutter.embedding.engine.FlutterJNI: void setAccessibilityFeatures(int)
+org.tensorflow.lite.InterpreterApi: java.lang.Long getLastNativeInferenceDurationNanoseconds()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: void release()
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setIconTintMode(android.view.MenuItem,android.graphics.PorterDuff$Mode)
+org.tensorflow.lite.InterpreterFactoryApi: java.lang.String schemaVersion()
+io.flutter.view.TextureRegistry$SurfaceTextureEntry: long id()
+io.flutter.embedding.engine.FlutterJNI: java.lang.String getVMServiceUri()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setSystemWindowInsets(androidx.core.graphics.Insets)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$Brightness: io.flutter.embedding.engine.systemchannels.PlatformChannel$Brightness valueOf(java.lang.String)
+androidx.appcompat.view.menu.ListMenuItemView: void setGroupDividerEnabled(boolean)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: java.lang.CharSequence getContainerTitle(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.SearchView: void setImeOptions(int)
+androidx.appcompat.widget.SearchView: void setInputType(int)
+androidx.appcompat.widget.SearchView: void setQueryHint(java.lang.CharSequence)
+org.tensorflow.lite.Interpreter: void resizeInput(int,int[])
+androidx.appcompat.widget.Toolbar: android.view.Menu getMenu()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: void finalize()
+androidx.recyclerview.widget.RecyclerView: void setScrollingTouchSlop(int)
+androidx.appcompat.widget.AppCompatTextView: int getFirstBaselineToTopHeight()
+io.flutter.plugin.platform.PlatformViewWrapper: int getRenderTargetWidth()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer$PerImageReader getActiveReader()
+androidx.appcompat.widget.SearchView: void setIconified(boolean)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: int getNnapiErrno()
+androidx.core.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+io.flutter.embedding.engine.FlutterJNI: void onBeginFrame()
+androidx.core.view.ViewCompat$Api20Impl: android.view.WindowInsets dispatchApplyWindowInsets(android.view.View,android.view.WindowInsets)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setUseNNAPI(boolean)
+androidx.appcompat.widget.Toolbar: void setTitleMarginEnd(int)
+kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState: kotlinx.coroutines.scheduling.CoroutineScheduler$WorkerState valueOf(java.lang.String)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int nativeGetInputIndex(long,java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getOutputNames(long)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: boolean isTextSelectable(android.view.accessibility.AccessibilityNodeInfo)
+androidx.core.view.ViewCompat$Api28Impl: void setAutofillId(android.view.View,androidx.core.view.autofill.AutofillIdCompat)
+org.tensorflow.lite.TensorImpl: void setTo(java.nio.Buffer)
+org.tensorflow.lite.TensorImpl: int dtype(long)
+io.flutter.embedding.engine.FlutterJNI: void deferredComponentInstallFailure(int,java.lang.String,boolean)
+io.flutter.view.TextureRegistry$SurfaceTextureEntry$-CC: void $default$setOnFrameConsumedListener(io.flutter.view.TextureRegistry$SurfaceTextureEntry,io.flutter.view.TextureRegistry$OnFrameConsumedListener)
+androidx.appcompat.widget.AppCompatImageView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+org.tensorflow.lite.Tensor$QuantizationParams: int getZeroPoint()
+androidx.recyclerview.widget.RecyclerView: void setRecycledViewPool(androidx.recyclerview.widget.RecyclerView$RecycledViewPool)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setAcceleratorName(java.lang.String)
+androidx.appcompat.widget.ActionBarContextView: void setSubtitle(java.lang.CharSequence)
+org.tensorflow.lite.Interpreter: Interpreter(org.tensorflow.lite.NativeInterpreterWrapperExperimental)
+org.tensorflow.lite.Interpreter: java.lang.Long getLastNativeInferenceDurationNanoseconds()
+androidx.appcompat.widget.SwitchCompat: void setTrackTintList(android.content.res.ColorStateList)
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterOverlaySurface createOverlaySurface()
+io.flutter.embedding.engine.FlutterJNI: void nativeUpdateDisplayMetrics(long)
+androidx.core.view.ViewCompat$Api21Impl: void setTranslationZ(android.view.View,float)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+kotlinx.coroutines.selects.TrySelectDetailedResult: kotlinx.coroutines.selects.TrySelectDetailedResult valueOf(java.lang.String)
+org.tensorflow.lite.gpu.GpuDelegateNative: void nativeDoNothing()
+io.flutter.view.TextureRegistry$ImageTextureEntry: long id()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiMode: io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiMode[] values()
+androidx.appcompat.widget.AppCompatTextView: android.view.textclassifier.TextClassifier getTextClassifier()
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: NnApiDelegateImpl(org.tensorflow.lite.nnapi.NnApiDelegate$Options)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setAllowBufferHandleOutput(boolean)
+org.tensorflow.lite.TensorImpl: int numBytes(long)
+io.flutter.view.AccessibilityViewEmbedder: java.lang.Integer getRecordFlutterId(android.view.View,android.view.accessibility.AccessibilityRecord)
+org.tensorflow.lite.TensorImpl: int[] getInputShapeIfDifferent(java.lang.Object)
+io.flutter.embedding.engine.FlutterJNI: void setLocalizationPlugin(io.flutter.plugin.localization.LocalizationPlugin)
+io.flutter.embedding.engine.FlutterJNI: boolean nativeFlutterTextUtilsIsRegionalIndicator(int)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+io.flutter.embedding.engine.systemchannels.TextInputChannel$TextInputType: io.flutter.embedding.engine.systemchannels.TextInputChannel$TextInputType valueOf(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void setSemanticsEnabled(boolean)
+androidx.appcompat.widget.SearchView: int getSuggestionCommitIconResId()
+androidx.core.graphics.drawable.IconCompat: IconCompat()
+org.tensorflow.lite.InterpreterImpl: java.lang.Long getLastNativeInferenceDurationNanoseconds()
+androidx.appcompat.widget.ActionBarContainer: android.view.View getTabContainer()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void setSize(int,int)
+io.flutter.view.AccessibilityViewEmbedder: android.view.accessibility.AccessibilityNodeInfo createAccessibilityNodeInfo(int)
+org.tensorflow.lite.DelegateFactory: org.tensorflow.lite.Delegate create(org.tensorflow.lite.RuntimeFlavor)
+org.tensorflow.lite.TensorImpl: java.nio.ByteBuffer asReadOnlyBuffer()
+org.tensorflow.lite.Delegate: void close()
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+io.flutter.plugins.GeneratedPluginRegistrant: void registerWith(io.flutter.embedding.engine.FlutterEngine)
+androidx.appcompat.widget.Toolbar: void setPopupTheme(int)
+io.flutter.view.AccessibilityBridge$AccessibilityFeature: io.flutter.view.AccessibilityBridge$AccessibilityFeature valueOf(java.lang.String)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: org.tensorflow.lite.TensorImpl getOutputTensor(java.lang.String)
+androidx.core.widget.NestedScrollView: float getVerticalScrollFactorCompat()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate getCompatAccessibilityDelegate()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: boolean isAccessibilityDataSensitive(android.view.accessibility.AccessibilityNodeInfo)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setAllowFp16PrecisionForFp32(boolean)
+androidx.core.view.ViewCompat$Api21Impl$1: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.appcompat.widget.SearchView: androidx.cursoradapter.widget.CursorAdapter getSuggestionsAdapter()
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootViewData(androidx.core.graphics.Insets)
+androidx.core.view.ViewCompat$Api28Impl: void setAccessibilityHeading(android.view.View,boolean)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options addDelegate(org.tensorflow.lite.Delegate)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VectorDrawableDelegateState: int getChangingConfigurations()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.media.ImageReader createImageReader33()
+androidx.recyclerview.widget.RecyclerView: void setPreserveFocusAfterLayout(boolean)
+androidx.appcompat.widget.Toolbar: int getContentInsetStart()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getUniqueId(android.view.accessibility.AccessibilityNodeInfo)
+io.flutter.embedding.engine.FlutterJNI: java.lang.String getObservatoryUri()
+androidx.appcompat.widget.SearchView: int getSuggestionRowLayout()
+androidx.appcompat.widget.ActionBarContextView: int getAnimatedVisibility()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void cleanup()
+androidx.recyclerview.widget.RecyclerView: void setLayoutFrozen(boolean)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void registerIn(android.app.Activity)
+androidx.preference.DropDownPreference: DropDownPreference(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.FitWindowsLinearLayout: void setOnFitSystemWindowsListener(androidx.appcompat.widget.FitWindowsViewGroup$OnFitSystemWindowsListener)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.view.Surface getForcedNewSurface()
+androidx.appcompat.widget.SwitchCompat: void setTextOn(java.lang.CharSequence)
+org.tensorflow.lite.Interpreter: void close()
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.preference.SwitchPreference: SwitchPreference(android.content.Context,android.util.AttributeSet)
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] values()
+androidx.appcompat.widget.ActionBarContextView: void setVisibility(int)
+androidx.core.widget.TextViewCompat$Api23Impl: void setHyphenationFrequency(android.widget.TextView,int)
+androidx.core.view.DisplayCutoutCompat$Api28Impl: java.util.List getBoundingRects(android.view.DisplayCutout)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int numTrims()
+androidx.appcompat.widget.Toolbar: android.widget.TextView getTitleTextView()
+org.tensorflow.lite.NativeInterpreterWrapperExperimental: void resetVariableTensors()
+androidx.appcompat.widget.SearchView: void setIconifiedByDefault(boolean)
+androidx.appcompat.widget.ActionBarContainer: void setSplitBackground(android.graphics.drawable.Drawable)
+androidx.window.layout.adapter.sidecar.SidecarCompat$TranslatingCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getNavigationIcon()
+org.tensorflow.lite.NativeInterpreterWrapper: long allocateTensors(long,long)
+androidx.recyclerview.widget.RecyclerView: boolean getClipToPadding()
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsets(int)
+androidx.appcompat.widget.AppCompatImageButton: void setImageURI(android.net.Uri)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setLogo(int)
+androidx.appcompat.widget.Toolbar: android.widget.TextView getSubtitleTextView()
+org.tensorflow.lite.gpu.GpuDelegate: void close()
+org.tensorflow.lite.TensorImpl: float quantizationScale(long)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: void deleteDelegate(long)
+io.flutter.plugins.sharedpreferences.LegacySharedPreferencesPlugin: LegacySharedPreferencesPlugin()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getTranslateX()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.core.view.ViewCompat$Api26Impl: boolean isImportantForAutofill(android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean access$800(io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer)
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getLogo()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: android.view.DisplayCutout createDisplayCutout(android.graphics.Rect,java.util.List)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: boolean hasRequestInitialAccessibilityFocus(android.view.accessibility.AccessibilityNodeInfo)
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: int getWindowAreaStatus()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setStableInsets(androidx.core.graphics.Insets)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean access$302(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback,boolean)
+org.tensorflow.lite.Interpreter: int getInputTensorCount()
+androidx.appcompat.view.menu.ListMenuItemView: void setChecked(boolean)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$ItemAnimator getItemAnimator()
+androidx.appcompat.widget.SwitchCompat: boolean getSplitTrack()
+io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureType: io.flutter.embedding.engine.renderer.FlutterRenderer$DisplayFeatureType valueOf(java.lang.String)
+io.flutter.plugins.imagepicker.Messages$CacheRetrievalType: io.flutter.plugins.imagepicker.Messages$CacheRetrievalType[] values()
+io.flutter.embedding.engine.FlutterJNI: void runBundleAndSnapshotFromLibrary(java.lang.String,java.lang.String,java.lang.String,android.content.res.AssetManager,java.util.List,long)
+org.tensorflow.lite.TensorImpl: java.lang.String name()
+androidx.appcompat.widget.SearchView$SearchAutoComplete: SearchView$SearchAutoComplete(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getStableInsets()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeColor(int)
+androidx.core.view.ViewCompat$Api21Impl: androidx.core.view.WindowInsetsCompat computeSystemWindowInsets(android.view.View,androidx.core.view.WindowInsetsCompat,android.graphics.Rect)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack$FlutterMutatorType: io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack$FlutterMutatorType valueOf(java.lang.String)
+androidx.core.view.ViewCompat$Api26Impl: void setAutofillHints(android.view.View,java.lang.String[])
+androidx.appcompat.widget.ContentFrameLayout: void setAttachListener(androidx.appcompat.widget.ContentFrameLayout$OnAttachListener)
+androidx.recyclerview.widget.RecyclerView: int getItemDecorationCount()
+androidx.core.view.WindowInsetsCompat$Impl: void copyRootViewBounds(android.view.View)
+androidx.appcompat.widget.SwitchCompat: void setThumbResource(int)
+androidx.appcompat.widget.SwitchCompat: void setSplitTrack(boolean)
+androidx.window.layout.adapter.sidecar.SidecarCompat: void setExtensionCallback(androidx.window.layout.adapter.sidecar.ExtensionInterfaceCompat$ExtensionCallbackInterface)
+org.tensorflow.lite.TensorImpl: int computeNumDimensions(java.lang.Object)
+io.flutter.embedding.engine.FlutterJNI: void setViewportMetrics(float,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int[],int[],int[])
+androidx.appcompat.widget.Toolbar: void setLogo(android.graphics.drawable.Drawable)
+org.tensorflow.lite.Interpreter: Interpreter(java.io.File,org.tensorflow.lite.Interpreter$Options)
+io.flutter.view.TextureRegistry$SurfaceProducer: android.view.Surface getSurface()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getCollectionItemRowTitle(java.lang.Object)
+androidx.appcompat.widget.Toolbar: android.view.MenuInflater getMenuInflater()
+io.flutter.embedding.engine.FlutterJNI: void notifyLowMemoryWarning()
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options addDelegateFactory(org.tensorflow.lite.DelegateFactory)
+io.flutter.view.FlutterCallbackInformation: FlutterCallbackInformation(java.lang.String,java.lang.String,java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getRootStableInsets()
+org.tensorflow.lite.Tensor: int[] shape()
+androidx.appcompat.widget.Toolbar: Toolbar(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.TensorFlowLite: java.lang.String version()
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: void pushTransform(float[])
+io.flutter.embedding.android.TransparencyMode: io.flutter.embedding.android.TransparencyMode[] values()
+androidx.core.view.ViewCompat$Api21Impl: boolean isNestedScrollingEnabled(android.view.View)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: androidx.core.view.WindowInsetsCompat build()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void setCallback(io.flutter.view.TextureRegistry$SurfaceProducer$Callback)
+kotlinx.coroutines.android.AndroidDispatcherFactory: java.lang.String hintOnError()
+org.tensorflow.lite.TensorFlowLite$PossiblyAvailableRuntime: TensorFlowLite$PossiblyAvailableRuntime(java.lang.String,java.lang.String)
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getSignatureOutputs(java.lang.String)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTintList(android.graphics.drawable.Drawable,android.content.res.ColorStateList)
+io.flutter.embedding.engine.FlutterJNI: boolean nativeGetIsSoftwareRenderingEnabled()
+androidx.core.content.ContextCompat$Api21Impl: java.io.File getNoBackupFilesDir(android.content.Context)
+androidx.appcompat.widget.Toolbar: void setTitle(int)
+org.tensorflow.lite.DataTypeUtils: DataTypeUtils()
+androidx.recyclerview.widget.RecyclerView: void setLayoutManager(androidx.recyclerview.widget.RecyclerView$LayoutManager)
+androidx.core.app.NotificationManagerCompat$Api24Impl: boolean areNotificationsEnabled(android.app.NotificationManager)
+org.tensorflow.lite.TensorImpl: int[] shapeSignature()
+androidx.appcompat.view.menu.ListMenuItemView: ListMenuItemView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewConfigurationCompat$Api28Impl: boolean shouldShowMenuShortcutsWhenKeyboardPresent(android.view.ViewConfiguration)
+androidx.core.view.WindowInsetsCompat$Impl: void setOverriddenInsets(androidx.core.graphics.Insets[])
+androidx.appcompat.widget.ButtonBarLayout: void setStacked(boolean)
+androidx.appcompat.widget.Toolbar: void setSubtitleTextColor(int)
+androidx.core.content.FileProvider$Api21Impl: java.io.File[] getExternalMediaDirs(android.content.Context)
+io.flutter.view.TextureRegistry$SurfaceTextureEntry: void setOnFrameConsumedListener(io.flutter.view.TextureRegistry$OnFrameConsumedListener)
+io.flutter.embedding.android.FlutterView: io.flutter.embedding.engine.renderer.FlutterRenderer$ViewportMetrics getViewportMetrics()
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setUseXNNPACK(boolean)
+org.tensorflow.lite.InterpreterApi: void resizeInput(int,int[],boolean)
+androidx.window.extensions.core.util.function.Predicate: boolean test(java.lang.Object)
+androidx.window.area.reflectionguard.WindowAreaComponentApi3Requirements: void addRearDisplayPresentationStatusListener(androidx.window.extensions.core.util.function.Consumer)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setAccessibilityDataSensitive(android.view.accessibility.AccessibilityNodeInfo,boolean)
+kotlinx.coroutines.channels.BufferOverflow: kotlinx.coroutines.channels.BufferOverflow[] values()
+org.tensorflow.lite.TensorImpl: int numDimensions()
+io.flutter.embedding.engine.FlutterJNI: float getScaledFontSize(float,int)
+androidx.appcompat.widget.AppCompatTextView: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.ActionBarContextView: void setContentHeight(int)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options addDelegateFactory(org.tensorflow.lite.DelegateFactory)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: FlutterRenderer$ImageTextureRegistryEntry(io.flutter.embedding.engine.renderer.FlutterRenderer,long)
+org.tensorflow.lite.TensorImpl: int index(long)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getCollapseIcon()
+androidx.appcompat.widget.SearchView: void setSubmitButtonEnabled(boolean)
+androidx.recyclerview.widget.RecyclerView: void setEdgeEffectFactory(androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory)
+io.flutter.embedding.engine.FlutterJNI: android.view.SurfaceControl$Transaction createTransaction()
+io.flutter.embedding.android.RenderMode: io.flutter.embedding.android.RenderMode valueOf(java.lang.String)
+androidx.appcompat.widget.ViewStubCompat: void setOnInflateListener(androidx.appcompat.widget.ViewStubCompat$OnInflateListener)
+androidx.window.area.reflectionguard.ExtensionWindowAreaStatusRequirements: android.util.DisplayMetrics getWindowAreaDisplayMetrics()
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options setNumThreads(int)
+androidx.appcompat.widget.Toolbar: void setOnMenuItemClickListener(androidx.appcompat.widget.Toolbar$OnMenuItemClickListener)
+androidx.core.view.MenuItemCompat$Api26Impl: android.content.res.ColorStateList getIconTintList(android.view.MenuItem)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setHotspotBounds(android.graphics.drawable.Drawable,int,int,int,int)
+androidx.preference.UnPressableLinearLayout: UnPressableLinearLayout(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.Interpreter: void allocateTensors()
+androidx.appcompat.widget.SearchView: int getInputType()
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options addDelegate(org.tensorflow.lite.Delegate)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setOverlayMode(boolean)
+androidx.appcompat.widget.AppCompatImageView: void setImageDrawable(android.graphics.drawable.Drawable)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setRotation(float)
+androidx.datastore.preferences.protobuf.ProtoSyntax: androidx.datastore.preferences.protobuf.ProtoSyntax[] values()
+org.tensorflow.lite.TensorImpl: int[] shapeSignature(long)
+androidx.datastore.preferences.protobuf.WireFormat$JavaType: androidx.datastore.preferences.protobuf.WireFormat$JavaType[] values()
+io.flutter.embedding.engine.FlutterJNI: android.graphics.Bitmap nativeGetBitmap(long)
+org.tensorflow.lite.Interpreter$Options: Interpreter$Options(org.tensorflow.lite.InterpreterApi$Options)
+androidx.appcompat.widget.SwitchCompat: int getThumbOffset()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedHeightMajor()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreStopped(android.app.Activity)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setIcon(android.graphics.drawable.Drawable)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void release()
+org.tensorflow.lite.gpu.CompatibilityList: boolean isDelegateSupportedOnThisDevice()
+org.tensorflow.lite.NativeInterpreterWrapperExperimental: void resetVariableTensors(long,long)
+io.flutter.embedding.android.FlutterImageView: android.view.Surface getSurface()
+io.flutter.view.TextureRegistry$ImageTextureEntry: void release()
+androidx.appcompat.widget.Toolbar: void setTitleMarginStart(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getRotation()
+androidx.core.widget.EdgeEffectCompat$Api31Impl: android.widget.EdgeEffect create(android.content.Context,android.util.AttributeSet)
+io.flutter.view.AccessibilityViewEmbedder: android.view.accessibility.AccessibilityNodeInfo convertToFlutterNode(android.view.accessibility.AccessibilityNodeInfo,int,android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean handlesCropAndRotation()
+androidx.core.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getSignatureKeys()
+androidx.core.graphics.drawable.IconCompat$Api26Impl: android.graphics.drawable.Drawable createAdaptiveIconDrawable(android.graphics.drawable.Drawable,android.graphics.drawable.Drawable)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setNnApiSupportLibraryHandle(long)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: void setTextSelectable(android.view.accessibility.AccessibilityNodeInfo,boolean)
+kotlinx.coroutines.android.AndroidExceptionPreHandler: AndroidExceptionPreHandler()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$Brightness: io.flutter.embedding.engine.systemchannels.PlatformChannel$Brightness[] values()
+androidx.appcompat.widget.AppCompatTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStopped(android.app.Activity)
+androidx.appcompat.widget.ActionBarOverlayLayout: ActionBarOverlayLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.widget.PopupWindowCompat$Api23Impl: boolean getOverlapAnchor(android.widget.PopupWindow)
+org.tensorflow.lite.TensorImpl: void writeDirectBuffer(long,java.nio.Buffer)
+androidx.appcompat.widget.AppCompatTextView: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+org.tensorflow.lite.InterpreterFactoryApi: org.tensorflow.lite.InterpreterApi create(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterApi$Options)
+io.flutter.view.TextureRegistry$SurfaceLifecycle: io.flutter.view.TextureRegistry$SurfaceLifecycle[] values()
+androidx.core.view.MenuItemCompat$Api26Impl: int getAlphabeticModifiers(android.view.MenuItem)
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedPreScroll(android.view.View,int,int,int[],int[])
+io.flutter.embedding.engine.FlutterJNI: void setAccessibilityFeaturesInNative(int)
+org.tensorflow.lite.Interpreter: void runForMultipleInputsOutputs(java.lang.Object[],java.util.Map)
+androidx.recyclerview.widget.RecyclerView: void setNestedScrollingEnabled(boolean)
+io.flutter.embedding.engine.FlutterJNI: void cleanupMessageData(long)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: FlutterMutatorsStack()
+io.flutter.embedding.engine.FlutterJNI: void nativeDispatchPlatformMessage(long,java.lang.String,java.nio.ByteBuffer,int,int)
+io.flutter.embedding.engine.FlutterJNI: void nativeSurfaceDestroyed(long)
+org.tensorflow.lite.InterpreterImpl: void resizeInput(int,int[])
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: long getMinDurationBetweenContentChangeMillis(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeTextType()
+androidx.core.view.ViewCompat$Api21Impl: android.content.res.ColorStateList getBackgroundTintList(android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: void waitOnFence(android.media.Image)
+io.flutter.embedding.engine.FlutterJNI: io.flutter.embedding.engine.FlutterJNI nativeSpawn(long,java.lang.String,java.lang.String,java.lang.String,java.util.List,long)
+androidx.core.view.ViewCompat$Api30Impl: boolean isImportantForContentCapture(android.view.View)
+android.support.v4.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStopped(android.app.Activity)
+org.tensorflow.lite.DataTypeUtils: java.lang.String toStringName(org.tensorflow.lite.DataType)
+io.flutter.embedding.engine.systemchannels.TextInputChannel$TextInputType: io.flutter.embedding.engine.systemchannels.TextInputChannel$TextInputType[] values()
+org.tensorflow.lite.gpu.CompatibilityList: CompatibilityList()
+org.tensorflow.lite.annotations.UsedByReflection: java.lang.String value()
+org.tensorflow.lite.gpu.CompatibilityList: boolean nativeIsDelegateSupportedOnThisDevice(long)
+org.tensorflow.lite.InterpreterImpl: int getInputTensorCount()
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeStepGranularity()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: void pushImage(android.media.Image)
+androidx.appcompat.widget.SwitchCompat: void setChecked(boolean)
+io.github.ponnamkarthik.toast.fluttertoast.FlutterToastPlugin: FlutterToastPlugin()
+androidx.appcompat.widget.FitWindowsFrameLayout: void setOnFitSystemWindowsListener(androidx.appcompat.widget.FitWindowsViewGroup$OnFitSystemWindowsListener)
+androidx.datastore.preferences.protobuf.FieldType$Collection: androidx.datastore.preferences.protobuf.FieldType$Collection valueOf(java.lang.String)
+androidx.recyclerview.widget.RecyclerView: void setOnFlingListener(androidx.recyclerview.widget.RecyclerView$OnFlingListener)
+io.flutter.plugins.GeneratedPluginRegistrant: GeneratedPluginRegistrant()
+com.example.proyecto.MainActivity: MainActivity()
+io.flutter.plugins.sharedpreferences.StringListLookupResultType: io.flutter.plugins.sharedpreferences.StringListLookupResultType[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: void setCancelled(boolean)
+io.flutter.embedding.engine.FlutterJNI: void dispatchSemanticsAction(int,io.flutter.view.AccessibilityBridge$Action)
+androidx.appcompat.widget.ActivityChooserView$InnerLayout: ActivityChooserView$InnerLayout(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: org.tensorflow.lite.TensorImpl getInputTensor(java.lang.String)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setDropDownBackgroundResource(int)
+androidx.core.view.ViewCompat$Api28Impl: void setAccessibilityPaneTitle(android.view.View,java.lang.CharSequence)
+io.flutter.embedding.engine.FlutterJNI: void updateJavaAssetManager(android.content.res.AssetManager,java.lang.String)
+androidx.lifecycle.ProcessLifecycleOwner$Api29Impl: void registerActivityLifecycleCallbacks(android.app.Activity,android.app.Application$ActivityLifecycleCallbacks)
+kotlinx.coroutines.CoroutineStart: kotlinx.coroutines.CoroutineStart[] values()
+org.tensorflow.lite.TensorImpl: int numBytes()
+org.tensorflow.lite.InterpreterApi$-CC: org.tensorflow.lite.InterpreterApi create(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterApi$Options)
+androidx.core.widget.TextViewCompat$Api23Impl: android.content.res.ColorStateList getCompoundDrawableTintList(android.widget.TextView)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: java.lang.String[] inputNames()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setPivotX(float)
+androidx.core.view.ViewCompat$Api26Impl: boolean isKeyboardNavigationCluster(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl20: void setOverriddenInsets(androidx.core.graphics.Insets[])
+androidx.window.layout.adapter.sidecar.DistinctElementSidecarCallback: void onWindowLayoutChanged(android.os.IBinder,androidx.window.sidecar.SidecarWindowLayoutInfo)
+androidx.appcompat.widget.SearchView: int getImeOptions()
+io.flutter.plugins.imagepicker.ImagePickerFileProvider: ImagePickerFileProvider()
+org.tensorflow.lite.RuntimeFlavor: org.tensorflow.lite.RuntimeFlavor valueOf(java.lang.String)
+io.flutter.view.AccessibilityBridge$StringAttributeType: io.flutter.view.AccessibilityBridge$StringAttributeType[] values()
+androidx.preference.ListPreference: ListPreference(android.content.Context,android.util.AttributeSet)
+io.flutter.view.TextureRegistry$SurfaceTextureEntry: void setOnTrimMemoryListener(io.flutter.view.TextureRegistry$OnTrimMemoryListener)
+io.flutter.embedding.android.KeyData$Type: io.flutter.embedding.android.KeyData$Type valueOf(java.lang.String)
+androidx.appcompat.widget.SearchView: void setSearchableInfo(android.app.SearchableInfo)
+androidx.core.content.res.ResourcesCompat$Api23Impl: android.content.res.ColorStateList getColorStateList(android.content.res.Resources,int,android.content.res.Resources$Theme)
+org.tensorflow.lite.TensorImpl: void readMultiDimensionalArray(long,java.lang.Object)
+org.tensorflow.lite.Tensor: int numBytes()
+org.tensorflow.lite.InterpreterImpl: void checkNotClosed()
+androidx.core.view.ViewCompat$Api21Impl$1: ViewCompat$Api21Impl$1(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+io.flutter.embedding.engine.FlutterJNI: void updateCustomAccessibilityActions(java.nio.ByteBuffer,java.lang.String[])
+androidx.preference.TwoStatePreference: TwoStatePreference(android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewConfigurationCompat$Api34Impl: int getScaledMaximumFlingVelocity(android.view.ViewConfiguration,int,int,int)
+io.flutter.embedding.engine.FlutterJNI: void onVsync(long,long,long)
+androidx.core.view.WindowInsetsCompat$Impl: int hashCode()
+org.tensorflow.lite.NativeSignatureRunnerWrapper: int getSubgraphIndex()
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.graphics.drawable.Icon toIcon(androidx.core.graphics.drawable.IconCompat,android.content.Context)
+androidx.appcompat.widget.ActionMenuView: void setPresenter(androidx.appcompat.widget.ActionMenuPresenter)
+io.flutter.embedding.engine.FlutterJNI: void prefetchDefaultFontManager()
+androidx.appcompat.widget.SwitchCompat: void setSwitchMinWidth(int)
+androidx.appcompat.widget.AppCompatTextView: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.appcompat.view.menu.ListMenuItemView: void setSubMenuArrowVisible(boolean)
+androidx.recyclerview.widget.RecyclerView: RecyclerView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: void setUniqueId(android.view.accessibility.AccessibilityNodeInfo,java.lang.String)
+io.flutter.view.AccessibilityViewEmbedder: boolean performAction(int,int,android.os.Bundle)
+io.flutter.embedding.engine.FlutterOverlaySurface: FlutterOverlaySurface(int,android.view.Surface)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: void install()
+androidx.core.widget.NestedScrollView: void setFillViewport(boolean)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: android.graphics.ColorFilter getColorFilter(android.graphics.drawable.Drawable)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: void setStateDescription(android.view.accessibility.AccessibilityNodeInfo,java.lang.CharSequence)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean access$102(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback,boolean)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: boolean access$300(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void updateTexImage()
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback: void onEnd(android.view.WindowInsetsAnimation)
+androidx.appcompat.widget.AlertDialogLayout: AlertDialogLayout(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.AppCompatTextView: int getLastBaselineToBottomHeight()
+io.flutter.plugin.platform.PlatformViewWrapper: int getRenderTargetHeight()
+android.support.v4.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+io.flutter.embedding.engine.FlutterJNI: void ensureRunningOnMainThread()
+org.tensorflow.lite.NativeInterpreterWrapper: void allowFp16PrecisionForFp32(long,boolean)
+org.tensorflow.lite.TensorFlowLite: TensorFlowLite()
+androidx.appcompat.widget.SearchView$SearchAutoComplete: int getSearchViewTextMinWidthDp()
+androidx.preference.PreferenceScreen: PreferenceScreen(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.DataType: DataType(java.lang.String,int,int)
+org.tensorflow.lite.InterpreterFactoryApi: org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface createNnApiDelegateImpl(org.tensorflow.lite.nnapi.NnApiDelegate$Options)
+org.tensorflow.lite.TensorImpl: boolean hasDelegateBufferHandle(long)
+androidx.core.view.MenuItemCompat$Api26Impl: int getNumericModifiers(android.view.MenuItem)
+io.flutter.embedding.android.RenderMode: io.flutter.embedding.android.RenderMode[] values()
+io.flutter.plugin.platform.SingleViewPresentation: SingleViewPresentation(android.content.Context,android.view.Display,io.flutter.plugin.platform.PlatformView,io.flutter.plugin.platform.AccessibilityEventsDelegate,int,android.view.View$OnFocusChangeListener)
+androidx.appcompat.widget.ActionBarContextView: ActionBarContextView(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.Toolbar: void setLogoDescription(java.lang.CharSequence)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setUiOptions(int)
+androidx.appcompat.widget.Toolbar: void setNavigationIcon(int)
+io.flutter.embedding.engine.FlutterJNI: void asyncWaitForVsync(long)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setAllowFp16(boolean)
+androidx.appcompat.widget.ViewStubCompat: ViewStubCompat(android.content.Context,android.util.AttributeSet)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getPivotX()
+io.flutter.embedding.engine.FlutterJNI: void destroyOverlaySurface2()
+androidx.versionedparcelable.CustomVersionedParcelable: CustomVersionedParcelable()
+io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$PlatformViewCreationRequest$RequestedDisplayMode: io.flutter.embedding.engine.systemchannels.PlatformViewsChannel$PlatformViewCreationRequest$RequestedDisplayMode valueOf(java.lang.String)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void detachFromGLContext()
+androidx.core.widget.TextViewCompat$Api23Impl: void setCompoundDrawableTintMode(android.widget.TextView,android.graphics.PorterDuff$Mode)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiMode: io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiMode valueOf(java.lang.String)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: void close()
+org.tensorflow.lite.TensorFlowLite$RuntimeFromSystem: TensorFlowLite$RuntimeFromSystem()
+io.flutter.embedding.engine.FlutterJNI: void addEngineLifecycleListener(io.flutter.embedding.engine.FlutterEngine$EngineLifecycleListener)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options setCancellable(boolean)
+androidx.appcompat.widget.ViewStubCompat: int getLayoutResource()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetRight(android.view.DisplayCutout)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$HapticFeedbackType: io.flutter.embedding.engine.systemchannels.PlatformChannel$HapticFeedbackType valueOf(java.lang.String)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void finalize()
+org.tensorflow.lite.Interpreter$Options: Interpreter$Options(org.tensorflow.lite.InterpreterImpl$Options)
+androidx.appcompat.widget.SearchView: void setAppSearchData(android.os.Bundle)
+org.tensorflow.lite.Interpreter: int getOutputIndex(java.lang.String)
+org.tensorflow.lite.nnapi.NnApiDelegateImpl: int getNnapiErrno(long)
+androidx.appcompat.widget.ActionBarContainer: void setPrimaryBackground(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.SearchView: java.lang.CharSequence getQuery()
+org.tensorflow.lite.Interpreter: void runSignature(java.util.Map,java.util.Map)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: android.view.accessibility.AccessibilityNodeInfo$AccessibilityAction getActionScrollInDirection()
+androidx.core.widget.NestedScrollView: float getTopFadingEdgeStrength()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setActionBarVisibilityCallback(androidx.appcompat.widget.ActionBarOverlayLayout$ActionBarVisibilityCallback)
+androidx.core.view.ViewConfigurationCompat$Api26Impl: float getScaledHorizontalScrollFactor(android.view.ViewConfiguration)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String getCacheDir()
+androidx.appcompat.widget.Toolbar: void setContentInsetEndWithActions(int)
+io.flutter.embedding.engine.FlutterJNI: void attachToNative()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setModelToken(java.lang.String)
+org.tensorflow.lite.gpu.CompatibilityList: long createCompatibilityList()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29()
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options setNumThreads(int)
+androidx.core.view.ViewCompat$Api21Impl: float getZ(android.view.View)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.View$OnApplyWindowInsetsListener getInsetsListener()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.exifinterface.media.ExifInterfaceUtils$Api21Impl: long lseek(java.io.FileDescriptor,long,int)
+org.tensorflow.lite.Interpreter: java.lang.String[] getSignatureKeys()
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: float getFinalOpacity()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.exifinterface.media.ExifInterfaceUtils$Api21Impl: java.io.FileDescriptor dup(java.io.FileDescriptor)
+org.tensorflow.lite.NativeInterpreterWrapper: NativeInterpreterWrapper(java.lang.String)
+androidx.appcompat.widget.ActionBarContextView: void setTitle(java.lang.CharSequence)
+io.flutter.embedding.android.FlutterActivityLaunchConfigs$BackgroundMode: io.flutter.embedding.android.FlutterActivityLaunchConfigs$BackgroundMode[] values()
+org.tensorflow.lite.TensorImpl: long createSignatureInputTensor(long,java.lang.String)
+androidx.appcompat.widget.SearchView: void setQueryRefinementEnabled(boolean)
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onNestedPreFling(android.view.ViewParent,android.view.View,float,float)
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeMaxTextSize()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiOverlay: io.flutter.embedding.engine.systemchannels.PlatformChannel$SystemUiOverlay valueOf(java.lang.String)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorView: void setOnDescendantFocusChangeListener(android.view.View$OnFocusChangeListener)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: boolean getAllowFp16()
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: android.media.Image acquireLatestImage()
+org.tensorflow.lite.TensorImpl: void delete(long)
+androidx.core.view.ViewCompat$Api26Impl: int getNextClusterForwardId(android.view.View)
+io.flutter.plugin.platform.PlatformViewWrapper: void setOnDescendantFocusChangeListener(android.view.View$OnFocusChangeListener)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback: android.view.View access$400(io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback)
+com.tundralabs.fluttertts.FlutterTtsPlugin: FlutterTtsPlugin()
+androidx.appcompat.widget.SearchView: void setSuggestionsAdapter(androidx.cursoradapter.widget.CursorAdapter)
+io.flutter.plugin.editing.ImeSyncDeferringInsetsCallback$AnimationCallback: android.view.WindowInsets onProgress(android.view.WindowInsets,java.util.List)
+org.tensorflow.lite.Interpreter: int getOutputTensorCount()
+androidx.appcompat.widget.SearchView: void setOnQueryTextListener(androidx.appcompat.widget.SearchView$OnQueryTextListener)
+androidx.recyclerview.widget.RecyclerView: void setViewCacheExtension(androidx.recyclerview.widget.RecyclerView$ViewCacheExtension)
+androidx.appcompat.view.menu.ActionMenuItemView: void setItemInvoker(androidx.appcompat.view.menu.MenuBuilder$ItemInvoker)
+androidx.appcompat.widget.ActionBarOverlayLayout: int getNestedScrollAxes()
+org.tensorflow.lite.InterpreterApi$Options: int getNumThreads()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory getEdgeEffectFactory()
+io.flutter.plugins.sharedpreferences.StringListLookupResultType: io.flutter.plugins.sharedpreferences.StringListLookupResultType valueOf(java.lang.String)
+androidx.core.app.ActivityCompat$Api23Impl: void requestPermissions(android.app.Activity,java.lang.String[],int)
+io.flutter.embedding.engine.FlutterJNI: void nativeSurfaceCreated(long,android.view.Surface)
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedScroll(android.view.ViewParent,android.view.View,int,int,int,int)
+org.tensorflow.lite.TensorFlowLite: java.lang.String runtimeVersion()
+androidx.core.view.ViewConfigurationCompat$Api26Impl: float getScaledVerticalScrollFactor(android.view.ViewConfiguration)
+androidx.core.widget.ImageViewCompat$Api21Impl: android.content.res.ColorStateList getImageTintList(android.widget.ImageView)
+androidx.core.view.ViewCompat$Api28Impl: void setScreenReaderFocusable(android.view.View,boolean)
+androidx.core.view.MenuItemCompat$Api26Impl: android.graphics.PorterDuff$Mode getIconTintMode(android.view.MenuItem)
+org.tensorflow.lite.NativeInterpreterWrapper: void allowBufferHandleOutput(long,boolean)
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float getDistance(android.widget.EdgeEffect)
+androidx.core.graphics.Insets$Api29Impl: android.graphics.Insets of(int,int,int,int)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$HapticFeedbackType: io.flutter.embedding.engine.systemchannels.PlatformChannel$HapticFeedbackType[] values()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+io.flutter.view.AccessibilityViewEmbedder: android.view.accessibility.AccessibilityNodeInfo getRootNode(android.view.View,int,android.graphics.Rect)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setTranslateY(float)
+androidx.core.graphics.drawable.DrawableCompat$Api23Impl: boolean setLayoutDirection(android.graphics.drawable.Drawable,int)
+org.tensorflow.lite.TensorFlowLite: org.tensorflow.lite.InterpreterFactoryApi getFactory(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime,java.lang.String,java.lang.String)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setHotspot(android.graphics.drawable.Drawable,float,float)
+androidx.appcompat.widget.ViewStubCompat: int getInflatedId()
+androidx.core.view.ViewCompat$Api26Impl: int getImportantForAutofill(android.view.View)
+org.tensorflow.lite.NativeInterpreterWrapper: boolean allocateTensorsIfNeeded()
+androidx.appcompat.widget.ActionBarContextView: java.lang.CharSequence getTitle()
+io.flutter.embedding.android.FlutterImageView$SurfaceKind: io.flutter.embedding.android.FlutterImageView$SurfaceKind valueOf(java.lang.String)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: NnApiDelegate$Options()
+org.tensorflow.lite.InterpreterApi$Options: InterpreterApi$Options()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setCacheDir(java.lang.String)
+io.flutter.embedding.android.FlutterView$ZeroSides: io.flutter.embedding.android.FlutterView$ZeroSides valueOf(java.lang.String)
+androidx.appcompat.widget.ActionBarOverlayLayout: java.lang.CharSequence getTitle()
+io.flutter.embedding.engine.FlutterOverlaySurface: android.view.Surface getSurface()
+io.flutter.embedding.engine.FlutterJNI: void scheduleFrame()
+io.flutter.embedding.engine.FlutterJNI: void init(android.content.Context,java.lang.String[],java.lang.String,java.lang.String,java.lang.String,long,int)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: java.util.List getFinalClippingPaths()
+androidx.appcompat.app.AlertController$RecycleListView: AlertController$RecycleListView(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.engine.FlutterJNI: void onFirstFrame()
+androidx.appcompat.widget.AppCompatTextView: void setBackgroundResource(int)
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedFling(android.view.View,float,float,boolean)
+io.flutter.embedding.android.FlutterView: io.flutter.plugin.common.BinaryMessenger getBinaryMessenger()
+org.tensorflow.lite.nnapi.NnApiDelegate: boolean hasErrors()
+io.flutter.embedding.android.FlutterView$ZeroSides: io.flutter.embedding.android.FlutterView$ZeroSides[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.Long getLastNativeInferenceDurationNanoseconds()
+org.tensorflow.lite.Interpreter: void setCancelled(boolean)
+io.flutter.embedding.engine.FlutterJNI: void dispatchEmptyPlatformMessage(java.lang.String,int)
+org.tensorflow.lite.InterpreterFactoryImpl: java.lang.String runtimeVersion()
+org.tensorflow.lite.NativeSignatureRunnerWrapper: long nativeGetSignatureRunner(long,java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30()
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: void onActivityCreated(android.app.Activity,android.os.Bundle)
+org.tensorflow.lite.InterpreterApi: int getOutputTensorCount()
+androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView: void setHoverListener(androidx.appcompat.widget.MenuItemHoverListener)
+org.tensorflow.lite.NativeInterpreterWrapperExperimental: NativeInterpreterWrapperExperimental(java.nio.ByteBuffer,org.tensorflow.lite.InterpreterImpl$Options)
+org.tensorflow.lite.Tensor: int numDimensions()
+io.flutter.embedding.engine.FlutterJNI: boolean nativeFlutterTextUtilsIsEmojiModifierBase(int)
+androidx.appcompat.widget.Toolbar: void setTitleMarginTop(int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.appcompat.widget.SearchView: SearchView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewCompat$Api21Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getScaleY()
+androidx.window.area.reflectionguard.WindowAreaComponentApi2Requirements: void removeRearDisplayStatusListener(androidx.window.extensions.core.util.function.Consumer)
+io.flutter.embedding.engine.FlutterJNI: FlutterJNI()
+org.tensorflow.lite.nnapi.NnApiDelegate: NnApiDelegate()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTint(android.graphics.drawable.Drawable,int)
+io.flutter.embedding.engine.FlutterJNI: void loadLibrary(android.content.Context)
+io.flutter.view.AccessibilityBridge$Action: io.flutter.view.AccessibilityBridge$Action valueOf(java.lang.String)
+androidx.lifecycle.ReportFragment: ReportFragment()
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.net.Uri getUri(java.lang.Object)
+androidx.appcompat.widget.AppCompatImageView: android.content.res.ColorStateList getSupportBackgroundTintList()
+org.tensorflow.lite.Interpreter: org.tensorflow.lite.Tensor getInputTensor(int)
+io.flutter.embedding.engine.systemchannels.PlatformChannel$DeviceOrientation: io.flutter.embedding.engine.systemchannels.PlatformChannel$DeviceOrientation valueOf(java.lang.String)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime getRuntime()
+androidx.startup.InitializationProvider: InitializationProvider()
+androidx.appcompat.widget.AppCompatTextView: void setLastBaselineToBottomHeight(int)
+androidx.recyclerview.widget.RecyclerView: void setAdapter(androidx.recyclerview.widget.RecyclerView$Adapter)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getOverflowIcon()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getScaleX()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathOffset(float)
+io.flutter.embedding.engine.FlutterJNI: long performNativeAttach(io.flutter.embedding.engine.FlutterJNI)
+androidx.appcompat.widget.ActionMenuView: void setOverflowReserved(boolean)
+io.flutter.embedding.engine.FlutterJNI: void dispatchPlatformMessage(java.lang.String,java.nio.ByteBuffer,int,int)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.InterpreterApi$Options setCancellable(boolean)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: void maybeWaitOnFence(android.media.Image)
+androidx.preference.SeekBarPreference: SeekBarPreference(android.content.Context,android.util.AttributeSet)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setAlphabeticShortcut(android.view.MenuItem,char,int)
+androidx.appcompat.widget.LinearLayoutCompat: int getDividerWidth()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setFillAlpha(float)
+io.flutter.embedding.engine.FlutterJNI: void markTextureFrameAvailable(long)
+io.flutter.embedding.engine.systemchannels.SettingsChannel$PlatformBrightness: io.flutter.embedding.engine.systemchannels.SettingsChannel$PlatformBrightness[] values()
+org.tensorflow.lite.Interpreter: Interpreter(java.nio.ByteBuffer,org.tensorflow.lite.Interpreter$Options)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setShowingForActionMode(boolean)
+androidx.appcompat.widget.SwitchCompat: void setThumbTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.SwitchCompat: android.graphics.PorterDuff$Mode getThumbTintMode()
+androidx.core.view.ViewCompat$Api21Impl: boolean isImportantForAccessibility(android.view.View)
+io.flutter.embedding.engine.FlutterJNI: void onRenderingStopped()
+org.tensorflow.lite.TensorFlowLite: org.tensorflow.lite.InterpreterFactoryApi getFactory(org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime)
+org.tensorflow.lite.TensorFlowLite: void init()
+androidx.core.graphics.drawable.IconCompat$Api28Impl: java.lang.String getResPackage(java.lang.Object)
+io.flutter.embedding.android.FlutterView: void setWindowInfoListenerDisplayFeatures(androidx.window.layout.WindowLayoutInfo)
+io.flutter.embedding.engine.FlutterJNI: void lambda$decodeImage$0(long,android.graphics.ImageDecoder,android.graphics.ImageDecoder$ImageInfo,android.graphics.ImageDecoder$Source)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: boolean access$302(io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer,boolean)
+androidx.appcompat.widget.SearchView: void setQuery(java.lang.CharSequence)
+androidx.datastore.preferences.protobuf.JavaType: androidx.datastore.preferences.protobuf.JavaType[] values()
+androidx.core.app.CoreComponentFactory: CoreComponentFactory()
+androidx.appcompat.widget.Toolbar: androidx.appcompat.widget.ActionMenuPresenter getOuterActionMenuPresenter()
+org.tensorflow.lite.TensorImpl: org.tensorflow.lite.TensorImpl fromSignatureInput(long,java.lang.String)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: androidx.core.graphics.PathParser$PathDataNode[] getPathData()
+androidx.appcompat.widget.AppCompatImageView: android.graphics.PorterDuff$Mode getSupportImageTintMode()
+io.flutter.embedding.engine.FlutterJNI: void registerTexture(long,io.flutter.embedding.engine.renderer.SurfaceTextureWrapper)
+io.flutter.embedding.android.FlutterImageView: android.media.ImageReader getImageReader()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+io.flutter.view.AccessibilityViewEmbedder: void addChildrenToFlutterNode(android.view.accessibility.AccessibilityNodeInfo,android.view.View,android.view.accessibility.AccessibilityNodeInfo)
+org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime: org.tensorflow.lite.InterpreterApi$Options$TfLiteRuntime[] values()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void getBoundsInWindow(android.view.accessibility.AccessibilityNodeInfo,android.graphics.Rect)
+io.flutter.embedding.engine.FlutterJNI: boolean isCodePointEmojiModifier(int)
+androidx.preference.Preference: Preference(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.NativeInterpreterWrapper: long createErrorReporter(int)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl20)
+org.tensorflow.lite.gpu.GpuDelegate: long getNativeHandle()
+org.tensorflow.lite.Tensor$QuantizationParams: float getScale()
+androidx.appcompat.widget.AppCompatImageView: void setSupportImageTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setStableInsets(androidx.core.graphics.Insets)
+io.flutter.embedding.engine.FlutterJNI: void nativeRegisterImageTexture(long,long,java.lang.ref.WeakReference,boolean)
+org.tensorflow.lite.InterpreterImpl: InterpreterImpl(java.io.File,org.tensorflow.lite.InterpreterImpl$Options)
+org.tensorflow.lite.InterpreterImpl$Options: InterpreterImpl$Options(org.tensorflow.lite.InterpreterApi$Options)
+io.flutter.embedding.engine.FlutterJNI: void nativeDispatchPointerDataPacket(long,java.nio.ByteBuffer,int)
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onStartNestedScroll(android.view.ViewParent,android.view.View,android.view.View,int)
+androidx.appcompat.widget.ViewStubCompat: android.view.LayoutInflater getLayoutInflater()
+androidx.appcompat.view.menu.ListMenuItemView: void setForceShowIcon(boolean)
+org.tensorflow.lite.NativeInterpreterWrapper: void allocateTensors()
+androidx.core.view.ViewCompat$Api21Impl: void setBackgroundTintList(android.view.View,android.content.res.ColorStateList)
+org.tensorflow.lite.NativeInterpreterWrapper: long createInterpreter(long,long,int,boolean,java.util.List)
+androidx.exifinterface.media.ExifInterfaceUtils$Api23Impl: void setDataSource(android.media.MediaMetadataRetriever,android.media.MediaDataSource)
+androidx.appcompat.widget.ViewStubCompat: void setInflatedId(int)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setNumericShortcut(android.view.MenuItem,char,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: ReportFragment$LifecycleCallbacks()
+androidx.datastore.preferences.protobuf.FieldType$Collection: androidx.datastore.preferences.protobuf.FieldType$Collection[] values()
+org.tensorflow.lite.NativeInterpreterWrapper: int getOutputIndex(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void setPlatformViewsController(io.flutter.plugin.platform.PlatformViewsController)
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: void attachToGLContext(int)
+androidx.appcompat.widget.ButtonBarLayout: void setAllowStacking(boolean)
+io.flutter.embedding.engine.systemchannels.LifecycleChannel$AppLifecycleState: io.flutter.embedding.engine.systemchannels.LifecycleChannel$AppLifecycleState valueOf(java.lang.String)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setHasNonEmbeddedTabs(boolean)
+androidx.appcompat.widget.SearchView: SearchView(android.content.Context,android.util.AttributeSet,int)
+androidx.core.content.res.ResourcesCompat$Api21Impl: android.graphics.drawable.Drawable getDrawable(android.content.res.Resources,int,android.content.res.Resources$Theme)
+io.flutter.embedding.engine.FlutterJNI: void hideOverlaySurface2()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostStarted(android.app.Activity)
+io.flutter.embedding.engine.FlutterJNI: void onSurfaceWindowChanged(android.view.Surface)
+androidx.preference.DialogPreference: DialogPreference(android.content.Context,android.util.AttributeSet)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: LifecycleDispatcher$DispatcherActivityCallback()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$ClipboardContentFormat: io.flutter.embedding.engine.systemchannels.PlatformChannel$ClipboardContentFormat[] values()
+androidx.appcompat.widget.SwitchCompat: void setThumbTextPadding(int)
+org.tensorflow.lite.Interpreter$Options: org.tensorflow.lite.Interpreter$Options setNumThreads(int)
+androidx.core.view.ViewCompat$Api21Impl: void setOnApplyWindowInsetsListener(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.core.view.ViewCompat$Api26Impl: boolean hasExplicitFocusable(android.view.View)
+io.flutter.embedding.engine.FlutterJNI: void nativeInit(android.content.Context,java.lang.String[],java.lang.String,java.lang.String,java.lang.String,long,int)
+androidx.core.view.ViewCompat$Api23Impl: int getScrollIndicators(android.view.View)
+androidx.appcompat.widget.LinearLayoutCompat: float getWeightSum()
+kotlin.collections.AbstractList: AbstractList()
+androidx.core.view.WindowInsetsCompat$Impl20: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int pendingDequeuedImages()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityPaused(android.app.Activity)
+io.flutter.view.AccessibilityBridge$AccessibilityFeature: io.flutter.view.AccessibilityBridge$AccessibilityFeature[] values()
+org.tensorflow.lite.InterpreterFactoryImpl: org.tensorflow.lite.nnapi.NnApiDelegate$PrivateInterface createNnApiDelegateImpl(org.tensorflow.lite.nnapi.NnApiDelegate$Options)
+org.tensorflow.lite.NativeSignatureRunnerWrapper: void nativeInvoke(long,long)
+androidx.window.area.reflectionguard.WindowAreaComponentApi2Requirements: void endRearDisplaySession()
+androidx.appcompat.widget.Toolbar: int getContentInsetEndWithActions()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: float getAlpha()
+org.tensorflow.lite.InterpreterImpl: org.tensorflow.lite.Tensor getOutputTensor(int)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedWidthMinor()
+io.flutter.view.TextureRegistry$ImageConsumer: android.media.Image acquireLatestImage()
+org.tensorflow.lite.NativeInterpreterWrapper: int getOutputTensorCount()
+io.flutter.view.TextureRegistry$SurfaceProducer: void setSize(int,int)
+androidx.core.view.ViewCompat$Api28Impl: boolean isAccessibilityHeading(android.view.View)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer$PerImageReader access$700(io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer)
+androidx.recyclerview.widget.RecyclerView: boolean getPreserveFocusAfterLayout()
+androidx.appcompat.widget.SwitchCompat: boolean getShowText()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedHeightMinor()
+androidx.appcompat.widget.LinearLayoutCompat: void setVerticalGravity(int)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: int getHeight()
+androidx.datastore.preferences.protobuf.ProtoSyntax: androidx.datastore.preferences.protobuf.ProtoSyntax valueOf(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: void nativeCleanupMessageData(long)
+org.tensorflow.lite.NativeInterpreterWrapper: boolean hasUnresolvedFlexOp(long)
+org.tensorflow.lite.DataType: int byteSize()
+io.flutter.embedding.engine.FlutterJNI: void nativeSetViewportMetrics(long,float,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int[],int[],int[])
+org.tensorflow.lite.NativeInterpreterWrapper: java.lang.String[] getInputNames(long)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedWidthMajor()
+androidx.appcompat.widget.Toolbar: int getContentInsetLeft()
+io.flutter.embedding.engine.renderer.SurfaceTextureWrapper: android.graphics.SurfaceTexture surfaceTexture()
+androidx.appcompat.widget.LinearLayoutCompat: void setDividerPadding(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat$CollectionItemInfoCompat buildCollectionItemInfoCompat(boolean,int,int,int,int,boolean,java.lang.String,java.lang.String)
+androidx.preference.EditTextPreference: EditTextPreference(android.content.Context,android.util.AttributeSet)
+org.tensorflow.lite.Interpreter: java.lang.String[] getSignatureOutputs(java.lang.String)
+org.tensorflow.lite.InterpreterImpl: org.tensorflow.lite.Tensor getInputTensor(int)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getLogoDescription()
+org.tensorflow.lite.InterpreterApi: int getInputIndex(java.lang.String)
+androidx.core.widget.NestedScrollView: int getMaxScrollAmount()
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getNavigationContentDescription()
+org.tensorflow.lite.InterpreterImpl: InterpreterImpl(org.tensorflow.lite.NativeInterpreterWrapper)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathEnd()
+androidx.appcompat.widget.AppCompatImageView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void applyTheme(android.graphics.drawable.Drawable,android.content.res.Resources$Theme)
+androidx.appcompat.widget.Toolbar: int getPopupTheme()
+org.tensorflow.lite.InterpreterImpl: void allocateTensors()
+org.tensorflow.lite.nnapi.NnApiDelegate: NnApiDelegate(org.tensorflow.lite.nnapi.NnApiDelegate$Options)
+org.tensorflow.lite.InterpreterImpl: int getOutputTensorCount()
+io.flutter.embedding.engine.FlutterJNI: void updateSemantics(java.nio.ByteBuffer,java.lang.String[],java.nio.ByteBuffer[])
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: FlutterRenderer$ImageReaderSurfaceProducer(io.flutter.embedding.engine.renderer.FlutterRenderer,long)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: java.lang.Object createRangeInfo(int,float,float,float)
+org.tensorflow.lite.RuntimeFlavor: org.tensorflow.lite.RuntimeFlavor[] values()
+androidx.core.view.ViewCompat$Api21Impl: java.lang.String getTransitionName(android.view.View)
+androidx.core.widget.TextViewCompat$Api28Impl: android.text.PrecomputedText$Params getTextMetricsParams(android.widget.TextView)
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedScrollAccepted(android.view.ViewParent,android.view.View,android.view.View,int)
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: void pushOpacity(float)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageReaderSurfaceProducer: void disableFenceForTest()
+io.flutter.embedding.android.FlutterView: void setDelegate(io.flutter.embedding.android.FlutterViewDelegate)
+io.flutter.plugin.editing.TextInputPlugin$InputTarget$Type: io.flutter.plugin.editing.TextInputPlugin$InputTarget$Type valueOf(java.lang.String)
+androidx.appcompat.widget.SwitchCompat: boolean getTargetCheckedState()
+io.flutter.plugin.platform.PlatformViewWrapper: void setTouchProcessor(io.flutter.embedding.android.AndroidTouchProcessor)
+org.tensorflow.lite.InterpreterFactory: org.tensorflow.lite.InterpreterApi create(java.io.File,org.tensorflow.lite.InterpreterApi$Options)
+io.flutter.view.TextureRegistry$SurfaceProducer: boolean handlesCropAndRotation()
+androidx.core.widget.NestedScrollView: float getBottomFadingEdgeStrength()
+io.flutter.embedding.engine.FlutterJNI: void nativeDispatchSemanticsAction(long,int,int,java.nio.ByteBuffer,int)
+org.tensorflow.lite.InterpreterApi$Options: java.util.List getDelegateFactories()
+androidx.preference.internal.PreferenceImageView: int getMaxHeight()
+io.flutter.embedding.engine.systemchannels.PlatformChannel$ClipboardContentFormat: io.flutter.embedding.engine.systemchannels.PlatformChannel$ClipboardContentFormat valueOf(java.lang.String)
+io.flutter.plugins.imagepicker.Messages$SourceCamera: io.flutter.plugins.imagepicker.Messages$SourceCamera valueOf(java.lang.String)
+io.flutter.embedding.engine.renderer.FlutterRenderer$ImageTextureRegistryEntry: android.media.Image acquireLatestImage()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityResumed(android.app.Activity)
+io.flutter.embedding.engine.FlutterJNI: void requestDartDeferredLibrary(int)
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State[] values()
+androidx.appcompat.widget.AppCompatTextView: void setTextMetricsParamsCompat(androidx.core.text.PrecomputedTextCompat$Params)
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: int getExecutionPreference()
+org.tensorflow.lite.Interpreter: org.tensorflow.lite.Tensor getInputTensorFromSignature(java.lang.String,java.lang.String)
+androidx.appcompat.widget.SwitchCompat: android.graphics.drawable.Drawable getTrackDrawable()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getTappableElementInsets()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: java.lang.String getModelToken()
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setIconTintList(android.view.MenuItem,android.content.res.ColorStateList)
+androidx.appcompat.widget.ActionBarOverlayLayout: int getActionBarHideOffset()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
+io.flutter.embedding.engine.FlutterJNI: boolean isCodePointEmoji(int)
+org.tensorflow.lite.InterpreterApi: org.tensorflow.lite.Tensor getInputTensor(int)
+androidx.core.view.ViewCompat$Api29Impl: java.util.List getSystemGestureExclusionRects(android.view.View)
+androidx.appcompat.widget.LinearLayoutCompat: void setGravity(int)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportImageTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatImageButton: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+io.flutter.embedding.engine.plugins.lifecycle.HiddenLifecycleReference: HiddenLifecycleReference(androidx.lifecycle.Lifecycle)
+androidx.core.app.NotificationManagerCompat$Api24Impl: int getImportance(android.app.NotificationManager)
+io.flutter.view.AccessibilityViewEmbedder: void setFlutterNodesTranslateBounds(android.view.accessibility.AccessibilityNodeInfo,android.graphics.Rect,android.view.accessibility.AccessibilityNodeInfo)
+kotlinx.coroutines.android.AndroidDispatcherFactory: kotlinx.coroutines.MainCoroutineDispatcher createDispatcher(java.util.List)
+io.flutter.embedding.android.KeyData$DeviceType: io.flutter.embedding.android.KeyData$DeviceType valueOf(java.lang.String)
+androidx.appcompat.widget.Toolbar: void setCollapseIcon(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getStrokeWidth()
+org.tensorflow.lite.DataTypeUtils: org.tensorflow.lite.DataType fromC(int)
+androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke: androidx.datastore.preferences.protobuf.GeneratedMessageLite$MethodToInvoke valueOf(java.lang.String)
+io.flutter.embedding.engine.FlutterJNI: android.graphics.Bitmap getBitmap()
+org.tensorflow.lite.nnapi.NnApiDelegate$Options: org.tensorflow.lite.nnapi.NnApiDelegate$Options setUseNnapiCpu(boolean)
+org.tensorflow.lite.InterpreterApi$Options: org.tensorflow.lite.InterpreterApi$Options addDelegateFactory(org.tensorflow.lite.DelegateFactory)
+androidx.appcompat.widget.SearchView: void setOnSearchClickListener(android.view.View$OnClickListener)
+org.tensorflow.lite.Interpreter: Interpreter(java.nio.ByteBuffer)
+androidx.core.view.ViewCompat$Api26Impl: void setTooltipText(android.view.View,java.lang.CharSequence)
+org.tensorflow.lite.Delegate$-CC: void $default$close(org.tensorflow.lite.Delegate)
+androidx.appcompat.view.menu.ActionMenuItemView: ActionMenuItemView(android.content.Context,android.util.AttributeSet)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeAlpha(float)
+io.flutter.view.FlutterCallbackInformation: io.flutter.view.FlutterCallbackInformation lookupCallbackInformation(long)
+io.flutter.embedding.engine.FlutterJNI: void dispatchSemanticsAction(int,io.flutter.view.AccessibilityBridge$Action,java.lang.Object)
+io.flutter.view.TextureRegistry$SurfaceTextureEntry: void release()
+org.tensorflow.lite.NativeInterpreterWrapper: long createModel(java.lang.String,long)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat getParent(android.view.accessibility.AccessibilityNodeInfo,int)
+androidx.window.area.reflectionguard.ExtensionWindowAreaPresentationRequirements: void setPresentationView(android.view.View)
+androidx.appcompat.widget.SwitchCompat: SwitchCompat(android.content.Context,android.util.AttributeSet)
+io.flutter.embedding.engine.FlutterJNI: boolean getIsSoftwareRenderingEnabled()
+io.flutter.embedding.engine.mutatorsstack.FlutterMutatorsStack: java.util.List getMutators()
+androidx.appcompat.widget.Toolbar: void setNavigationIcon(android.graphics.drawable.Drawable)
+io.flutter.embedding.engine.FlutterJNI: void destroyOverlaySurfaces()
+androidx.appcompat.widget.AppCompatTextView: void setTextFuture(java.util.concurrent.Future)
+androidx.appcompat.widget.AppCompatImageView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$Adapter getAdapter()
+org.tensorflow.lite.InterpreterApi$Options: InterpreterApi$Options(org.tensorflow.lite.InterpreterApi$Options)
+org.tensorflow.lite.NativeInterpreterWrapper: void run(java.lang.Object[],java.util.Map)
+androidx.appcompat.widget.SwitchCompat: int getSwitchMinWidth()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemGestureInsets(androidx.core.graphics.Insets)

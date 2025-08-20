@@ -1,0 +1,2 @@
+C:/Users/User/Desktop/Angie/aplicacionesMoviles/proyecto01/proyecto/build/.cxx/RelWithDebInfo/4g284s2k/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/Angie/aplicacionesMoviles/proyecto01/proyecto/build/.cxx/RelWithDebInfo/4g284s2k/armeabi-v7a/CMakeFiles/rebuild_cache.dir
